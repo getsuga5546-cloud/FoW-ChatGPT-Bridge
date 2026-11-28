@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-11-28T18:30:52.386Z",
+  "generated_at": "2026-11-28T23:17:18.897Z",
   "count": 86,
   "clubs": [
     {
@@ -431,6 +431,12 @@
       "president": "PawStormX"
     },
     {
+      "elo": 5208,
+      "club": "FoW Firebirds",
+      "clubCode": "MRRDRS",
+      "president": "Altair"
+    },
+    {
       "elo": 5201,
       "club": "FoW Scorpion XX",
       "clubCode": "RNCPLJ",
@@ -459,12 +465,6 @@
       "club": "FoW BlackSite",
       "clubCode": "DRTNBL",
       "president": "Pearl"
-    },
-    {
-      "elo": 5115,
-      "club": "FoW Firebirds",
-      "clubCode": "MRRDRS",
-      "president": "Altair"
     },
     {
       "elo": 5115,
