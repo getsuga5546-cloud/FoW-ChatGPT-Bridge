@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-11-29T16:30:06.869Z",
+  "generated_at": "2026-11-29T16:31:22.830Z",
   "count": 86,
   "clubs": [
     {
@@ -544,7 +544,7 @@
       "citiesCount": 13
     },
     {
-      "elo": 5115,
+      "elo": 5144,
       "club": "FoW Trailblazers",
       "clubCode": "GMQJNC",
       "president": "Jan 3",
