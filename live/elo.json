@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-11-30T11:46:40.249Z",
+  "generated_at": "2026-11-30T13:33:48.035Z",
   "count": 86,
   "clubs": [
     {
@@ -425,6 +425,20 @@
       "citiesCount": null
     },
     {
+      "elo": 5314,
+      "club": "FoW SunWings",
+      "clubCode": "DQLBCD",
+      "president": "X13",
+      "citiesCount": 8
+    },
+    {
+      "elo": 5303,
+      "club": "FoW Cheers!",
+      "clubCode": "KCJNLD",
+      "president": "Melo's Warehouse",
+      "citiesCount": 25
+    },
+    {
       "elo": 5302,
       "club": "FoW Bartenders",
       "clubCode": "QDJMRH",
@@ -453,25 +467,11 @@
       "citiesCount": 13
     },
     {
-      "elo": 5279,
-      "club": "FoW SunWings",
-      "clubCode": "DQLBCD",
-      "president": "X13",
-      "citiesCount": 8
-    },
-    {
       "elo": 5276,
       "club": "Road to FoW",
       "clubCode": "BHJJDD",
       "president": "NightBloom",
       "citiesCount": 13
-    },
-    {
-      "elo": 5268,
-      "club": "FoW Cheers!",
-      "clubCode": "KCJNLD",
-      "president": "Melo's Warehouse",
-      "citiesCount": 25
     },
     {
       "elo": 5267,
