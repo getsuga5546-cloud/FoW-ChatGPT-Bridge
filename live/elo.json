@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-11-30T02:24:09.093Z",
+  "generated_at": "2026-11-30T02:29:18.160Z",
   "count": 86,
   "clubs": [
     {
@@ -495,18 +495,18 @@
       "citiesCount": 10
     },
     {
+      "elo": 5241,
+      "club": "FoW Firebirds",
+      "clubCode": "MRRDRS",
+      "president": "Altair",
+      "citiesCount": 13
+    },
+    {
       "elo": 5216,
       "club": "FoW Sweet Garden",
       "clubCode": "TMRTCR",
       "president": "PawStormX",
       "citiesCount": null
-    },
-    {
-      "elo": 5208,
-      "club": "FoW Firebirds",
-      "clubCode": "MRRDRS",
-      "president": "Altair",
-      "citiesCount": 13
     },
     {
       "elo": 5206,
