@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-11-30T07:52:20.803Z",
+  "generated_at": "2026-11-30T08:02:09.205Z",
   "count": 86,
   "clubs": [
     {
@@ -299,6 +299,20 @@
       "citiesCount": null
     },
     {
+      "elo": 5609,
+      "club": "FoW Sentinel 3",
+      "clubCode": "GMPLQL",
+      "president": "Hokusai 20",
+      "citiesCount": null
+    },
+    {
+      "elo": 5609,
+      "club": "FoW Shooters",
+      "clubCode": "MMPTBB",
+      "president": "shot 7",
+      "citiesCount": null
+    },
+    {
       "elo": 5590,
       "club": "FoW Ice Bears",
       "clubCode": "DFTHCS",
@@ -306,17 +320,10 @@
       "citiesCount": null
     },
     {
-      "elo": 5581,
-      "club": "FoW Sentinel 3",
-      "clubCode": "GMPLQL",
-      "president": "Hokusai 20",
-      "citiesCount": null
-    },
-    {
-      "elo": 5581,
-      "club": "FoW Shooters",
-      "clubCode": "MMPTBB",
-      "president": "shot 7",
+      "elo": 5574,
+      "club": "Force Of War II",
+      "clubCode": "CGBHTG",
+      "president": "BarBerry",
       "citiesCount": null
     },
     {
@@ -327,67 +334,60 @@
       "citiesCount": null
     },
     {
-      "elo": 5546,
-      "club": "Force Of War II",
-      "clubCode": "CGBHTG",
-      "president": "BarBerry",
-      "citiesCount": null
-    },
-    {
-      "elo": 5496,
-      "club": "FoW Fyr",
-      "clubCode": "DRRSHC",
-      "president": "Apr-3",
-      "citiesCount": null
-    },
-    {
-      "elo": 5487,
-      "club": "FoW Neverland II",
-      "clubCode": "BTDMNB",
-      "president": "Ash-13",
-      "citiesCount": null
-    },
-    {
-      "elo": 5487,
+      "elo": 5518,
       "club": "FoW Eternal Wanderer 3",
       "clubCode": "SDKHRT",
       "president": "Ingot Landing",
       "citiesCount": 13
     },
     {
-      "elo": 5470,
-      "club": "FoW Soul Society",
-      "clubCode": "LQNTCH",
-      "president": "Amethys",
-      "citiesCount": 13
-    },
-    {
-      "elo": 5456,
+      "elo": 5484,
       "club": "FoW S34h3hs77u2h",
       "clubCode": "LMKCMP",
       "president": "s76 Honeysuckle",
       "citiesCount": null
     },
     {
-      "elo": 5451,
-      "club": "FoW Adeptus Astartes",
-      "clubCode": "HTMGCD",
-      "president": "Issac 27",
+      "elo": 5468,
+      "club": "FoW Fyr",
+      "clubCode": "DRRSHC",
+      "president": "Apr-3",
       "citiesCount": null
     },
     {
-      "elo": 5419,
+      "elo": 5459,
+      "club": "FoW Neverland II",
+      "clubCode": "BTDMNB",
+      "president": "Ash-13",
+      "citiesCount": null
+    },
+    {
+      "elo": 5448,
       "club": "FoW Eternal Wanderer 2",
       "clubCode": "RBLGNS",
       "president": "764",
       "citiesCount": null
     },
     {
-      "elo": 5415,
+      "elo": 5443,
       "club": "FoW Sentinels 5",
       "clubCode": "JFPTQP",
       "president": "S5 Prez",
       "citiesCount": 13
+    },
+    {
+      "elo": 5439,
+      "club": "FoW Soul Society",
+      "clubCode": "LQNTCH",
+      "president": "Amethys",
+      "citiesCount": 13
+    },
+    {
+      "elo": 5423,
+      "club": "FoW Adeptus Astartes",
+      "clubCode": "HTMGCD",
+      "president": "Issac 27",
+      "citiesCount": null
     },
     {
       "elo": 5404,
@@ -397,45 +397,38 @@
       "citiesCount": 13
     },
     {
-      "elo": 5367,
-      "club": "The FoW Beach House",
-      "clubCode": "QMGGFC",
-      "president": "MN 2",
-      "citiesCount": null
-    },
-    {
-      "elo": 5345,
+      "elo": 5373,
       "club": "FoW Synédrion Xenon",
       "clubCode": "NFFJCN",
       "president": "Jan 9",
       "citiesCount": 13
     },
     {
-      "elo": 5345,
-      "club": "FoW CodeX",
-      "clubCode": "QQTFQL",
-      "president": "NightScorpion",
-      "citiesCount": null
-    },
-    {
-      "elo": 5343,
+      "elo": 5373,
       "club": "FoW Rocket Racoons",
       "clubCode": "GBCMTG",
       "president": "Queen Champ",
       "citiesCount": 13
     },
     {
-      "elo": 5330,
+      "elo": 5339,
+      "club": "The FoW Beach House",
+      "clubCode": "QMGGFC",
+      "president": "MN 2",
+      "citiesCount": null
+    },
+    {
+      "elo": 5316,
+      "club": "FoW CodeX",
+      "clubCode": "QQTFQL",
+      "president": "NightScorpion",
+      "citiesCount": null
+    },
+    {
+      "elo": 5302,
       "club": "FoW Bartenders",
       "clubCode": "QDJMRH",
       "president": "FL-2",
-      "citiesCount": 13
-    },
-    {
-      "elo": 5305,
-      "club": "Road to FoW",
-      "clubCode": "BHJJDD",
-      "president": "NightBloom",
       "citiesCount": 13
     },
     {
@@ -444,6 +437,13 @@
       "clubCode": "SJJJTR",
       "president": "OC20",
       "citiesCount": null
+    },
+    {
+      "elo": 5289,
+      "club": "FoW Imperial Legacy",
+      "clubCode": "HCFCRD",
+      "president": "May 2",
+      "citiesCount": 13
     },
     {
       "elo": 5282,
@@ -460,6 +460,13 @@
       "citiesCount": 8
     },
     {
+      "elo": 5276,
+      "club": "Road to FoW",
+      "clubCode": "BHJJDD",
+      "president": "NightBloom",
+      "citiesCount": 13
+    },
+    {
       "elo": 5268,
       "club": "FoW Cheers!",
       "clubCode": "KCJNLD",
@@ -474,20 +481,6 @@
       "citiesCount": 8
     },
     {
-      "elo": 5260,
-      "club": "FoW Imperial Legacy",
-      "clubCode": "HCFCRD",
-      "president": "May 2",
-      "citiesCount": 13
-    },
-    {
-      "elo": 5250,
-      "club": "FoW Blue Crown",
-      "clubCode": "MGRRNS",
-      "president": "QC-1",
-      "citiesCount": 13
-    },
-    {
       "elo": 5248,
       "club": "The Drain",
       "clubCode": "MQFPBN",
@@ -499,6 +492,20 @@
       "club": "FoW Firebirds",
       "clubCode": "MRRDRS",
       "president": "Altair",
+      "citiesCount": 13
+    },
+    {
+      "elo": 5227,
+      "club": "FoW Space Sheep",
+      "clubCode": "DRKJDP",
+      "president": "Navy",
+      "citiesCount": 13
+    },
+    {
+      "elo": 5222,
+      "club": "FoW Blue Crown",
+      "clubCode": "MGRRNS",
+      "president": "QC-1",
       "citiesCount": 13
     },
     {
@@ -523,24 +530,10 @@
       "citiesCount": null
     },
     {
-      "elo": 5196,
-      "club": "FoW Space Sheep",
-      "clubCode": "DRKJDP",
-      "president": "Navy",
-      "citiesCount": 13
-    },
-    {
-      "elo": 5174,
+      "elo": 5175,
       "club": "FoW Tutelaries",
       "clubCode": "PRNNGT",
       "president": "MN13",
-      "citiesCount": 13
-    },
-    {
-      "elo": 5171,
-      "club": "FoW BlackSite",
-      "clubCode": "DRTNBL",
-      "president": "Pearl",
       "citiesCount": 13
     },
     {
@@ -548,6 +541,13 @@
       "club": "FoW Trailblazers",
       "clubCode": "GMQJNC",
       "president": "Jan 3",
+      "citiesCount": 13
+    },
+    {
+      "elo": 5140,
+      "club": "FoW BlackSite",
+      "clubCode": "DRTNBL",
+      "president": "Pearl",
       "citiesCount": 13
     },
     {
