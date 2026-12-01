@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-01T13:39:02.648Z",
+  "generated_at": "2026-12-01T14:09:35.837Z",
   "count": 86,
   "clubs": [
     {
@@ -366,7 +366,7 @@
       "club": "FoW Eternal Wanderer 2",
       "clubCode": "RBLGNS",
       "president": "764",
-      "citiesCount": null
+      "citiesCount": 13
     },
     {
       "elo": 5443,
