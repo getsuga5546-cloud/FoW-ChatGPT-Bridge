@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-01T01:27:24.352Z",
+  "generated_at": "2026-12-01T01:28:04.696Z",
   "count": 86,
   "clubs": [
     {
@@ -219,98 +219,98 @@
       "club": "FoW Berserker",
       "clubCode": "NFPJCN",
       "president": "11.25",
-      "citiesCount": null
+      "citiesCount": 8
     },
     {
       "elo": 6031,
       "club": "FoW Regalia Realms",
       "clubCode": "RTMJML",
       "president": "CoCoa Peeble",
-      "citiesCount": null
+      "citiesCount": 8
     },
     {
       "elo": 6002,
       "club": "FoW Icebears Drei",
       "clubCode": "CCGQHQ",
       "president": "MRH2",
-      "citiesCount": null
+      "citiesCount": 8
     },
     {
       "elo": 5968,
       "club": "FoW Diamond Dust",
       "clubCode": "CSDCQC",
       "president": "IRIS-3",
-      "citiesCount": null
+      "citiesCount": 8
     },
     {
       "elo": 5901,
       "club": "FoW Stranger Things",
       "clubCode": "NHTMMJ",
       "president": "Rigel",
-      "citiesCount": null
+      "citiesCount": 8
     },
     {
       "elo": 5894,
       "club": "FoW Eternal Wanderer ",
       "clubCode": "RMRRCH",
       "president": "42 Ingot",
-      "citiesCount": null
+      "citiesCount": 8
     },
     {
       "elo": 5856,
       "club": "FoW Hellblade",
       "clubCode": "QPNJJH",
       "president": "Auralis",
-      "citiesCount": null
+      "citiesCount": 8
     },
     {
       "elo": 5829,
       "club": "Force of War IX",
       "clubCode": "HGNMSM",
       "president": "Uranium",
-      "citiesCount": null
+      "citiesCount": 8
     },
     {
       "elo": 5753,
       "club": "FoW Bope",
       "clubCode": "HDDKRN",
       "president": "Issac 32",
-      "citiesCount": null
+      "citiesCount": 8
     },
     {
       "elo": 5739,
       "club": "FoW Encore Racoons",
       "clubCode": "DRCQRR",
       "president": "Wn-3",
-      "citiesCount": null
+      "citiesCount": 8
     },
     {
       "elo": 5677,
       "club": "FoW Soul Guard",
       "clubCode": "BBGPGR",
       "president": "June 2",
-      "citiesCount": null
+      "citiesCount": 8
     },
     {
       "elo": 5665,
       "club": "FoW Sentinels",
       "clubCode": "LNDGDP",
       "president": "Mahkota 3",
-      "citiesCount": null
+      "citiesCount": 8
     },
     {
       "elo": 5609,
       "club": "FoW Sentinel 3",
       "clubCode": "GMPLQL",
       "president": "Hokusai 20",
-      "citiesCount": null
+      "citiesCount": 8
     },
     {
       "elo": 5609,
       "club": "FoW Shooters",
       "clubCode": "MMPTBB",
       "president": "shot 7",
-      "citiesCount": null
+      "citiesCount": 8
     },
     {
       "elo": 5590,
