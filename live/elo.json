@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-02T13:47:06.532Z",
+  "generated_at": "2026-12-02T13:47:48.989Z",
   "count": 86,
   "clubs": [
     {
@@ -233,7 +233,7 @@
       "club": "FoW Icebears Drei",
       "clubCode": "CCGQHQ",
       "president": "MRH2",
-      "citiesCount": 13
+      "citiesCount": 8
     },
     {
       "elo": 5939,
