@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-02T14:52:21.514Z",
+  "generated_at": "2026-12-02T16:27:51.603Z",
   "count": 86,
   "clubs": [
     {
@@ -167,6 +167,13 @@
     },
     {
       "elo": 6252,
+      "club": "FoW Neverland",
+      "clubCode": "SFBLPJ",
+      "president": "ASH2",
+      "citiesCount": null
+    },
+    {
+      "elo": 6252,
       "club": "FoW Peace Keeper",
       "clubCode": "CFSNDK",
       "president": "Mahkota 2",
@@ -191,13 +198,6 @@
       "club": "Force of War VIII",
       "clubCode": "MQKJMK",
       "president": "At-2",
-      "citiesCount": null
-    },
-    {
-      "elo": 6223,
-      "club": "FoW Neverland",
-      "clubCode": "SFBLPJ",
-      "president": "ASH2",
       "citiesCount": null
     },
     {
