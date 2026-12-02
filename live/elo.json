@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-02T11:20:23.114Z",
+  "generated_at": "2026-12-02T11:25:34.440Z",
   "count": 86,
   "clubs": [
     {
@@ -331,7 +331,7 @@
       "club": "FoW Minotaurs",
       "clubCode": "DLBMTN",
       "president": "Princess Melo",
-      "citiesCount": null
+      "citiesCount": 13
     },
     {
       "elo": 5518,
