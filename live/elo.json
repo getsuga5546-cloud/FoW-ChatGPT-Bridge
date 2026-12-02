@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-01T16:48:56.619Z",
+  "generated_at": "2026-12-02T00:40:40.143Z",
   "count": 86,
   "clubs": [
     {
@@ -93,13 +93,6 @@
       "club": "FoW Made In Brazil",
       "clubCode": "JJTDHF",
       "president": "OC269",
-      "citiesCount": null
-    },
-    {
-      "elo": 6358,
-      "club": "FoW Sobrenatural BR7",
-      "clubCode": "HQLHFK",
-      "president": "Full Moon 1",
       "citiesCount": null
     },
     {
@@ -387,6 +380,13 @@
       "club": "FoW Adeptus Astartes",
       "clubCode": "HTMGCD",
       "president": "Issac 27",
+      "citiesCount": null
+    },
+    {
+      "elo": 5415,
+      "club": "FoW Sobrenatural BR7",
+      "clubCode": "HQLHFK",
+      "president": "Full Moon 1",
       "citiesCount": null
     },
     {
