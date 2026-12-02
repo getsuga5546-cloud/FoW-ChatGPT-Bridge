@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-02T14:42:04.878Z",
+  "generated_at": "2026-12-02T14:46:50.439Z",
   "count": 86,
   "clubs": [
     {
@@ -212,7 +212,7 @@
       "club": "Twist Of Fate",
       "clubCode": "MNGBBC",
       "president": "n28.10 Oolong",
-      "citiesCount": null
+      "citiesCount": 8
     },
     {
       "elo": 6074,
