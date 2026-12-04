@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-04T11:13:01.266Z",
+  "generated_at": "2026-12-04T12:40:01.757Z",
   "count": 86,
   "clubs": [
     {
@@ -411,13 +411,6 @@
       "citiesCount": 13
     },
     {
-      "elo": 5339,
-      "club": "The FoW Beach House",
-      "clubCode": "QMGGFC",
-      "president": "MN 2",
-      "citiesCount": 13
-    },
-    {
       "elo": 5316,
       "club": "FoW CodeX",
       "clubCode": "QQTFQL",
@@ -430,6 +423,20 @@
       "clubCode": "DQLBCD",
       "president": "X13",
       "citiesCount": 8
+    },
+    {
+      "elo": 5310,
+      "club": "The FoW Beach House",
+      "clubCode": "QMGGFC",
+      "president": "MN 2",
+      "citiesCount": 13
+    },
+    {
+      "elo": 5307,
+      "club": "Road to FoW",
+      "clubCode": "BHJJDD",
+      "president": "NightBloom",
+      "citiesCount": 13
     },
     {
       "elo": 5303,
@@ -464,13 +471,6 @@
       "club": "FoW Twin Essence",
       "clubCode": "BTPPKS",
       "president": "X10",
-      "citiesCount": 13
-    },
-    {
-      "elo": 5276,
-      "club": "Road to FoW",
-      "clubCode": "BHJJDD",
-      "president": "NightBloom",
       "citiesCount": 13
     },
     {
