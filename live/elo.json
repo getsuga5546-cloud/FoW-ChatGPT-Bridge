@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-04T06:01:08.550Z",
+  "generated_at": "2026-12-04T06:06:46.024Z",
   "count": 86,
   "clubs": [
     {
@@ -205,7 +205,7 @@
       "club": "Force Of War VII",
       "clubCode": "GPDKRS",
       "president": "Aug-2",
-      "citiesCount": 8
+      "citiesCount": 13
     },
     {
       "elo": 6141,
