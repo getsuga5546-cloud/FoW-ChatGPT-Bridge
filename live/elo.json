@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-04T16:12:37.765Z",
+  "generated_at": "2026-12-04T16:13:52.566Z",
   "count": 86,
   "clubs": [
     {
@@ -299,7 +299,7 @@
       "citiesCount": 13
     },
     {
-      "elo": 5608,
+      "elo": 5580,
       "club": "FoW Sentinel 3",
       "clubCode": "GMPLQL",
       "president": "Hokusai 20",
