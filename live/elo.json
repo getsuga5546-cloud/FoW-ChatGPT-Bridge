@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-04T19:43:48.791Z",
+  "generated_at": "2026-12-04T21:05:25.697Z",
   "count": 86,
   "clubs": [
     {
@@ -54,17 +54,10 @@
       "citiesCount": null
     },
     {
-      "elo": 6745,
+      "elo": 6773,
       "club": "FoW Magslingers",
       "clubCode": "JCTQHD",
       "president": "FKR 25",
-      "citiesCount": null
-    },
-    {
-      "elo": 6661,
-      "club": "FoW Royal Abattoir",
-      "clubCode": "LDQSQM",
-      "president": "Steakopolis",
       "citiesCount": null
     },
     {
@@ -75,7 +68,14 @@
       "citiesCount": null
     },
     {
-      "elo": 6513,
+      "elo": 6633,
+      "club": "FoW Royal Abattoir",
+      "clubCode": "LDQSQM",
+      "president": "Steakopolis",
+      "citiesCount": null
+    },
+    {
+      "elo": 6542,
       "club": "Force of War IV",
       "clubCode": "RLBLPB",
       "president": "FL 13",
@@ -89,35 +89,28 @@
       "citiesCount": null
     },
     {
-      "elo": 6450,
-      "club": "FoW Made In Brazil",
-      "clubCode": "JJTDHF",
-      "president": "OC269",
-      "citiesCount": null
-    },
-    {
-      "elo": 6412,
+      "elo": 6440,
       "club": "FoW Sobrenatural BR7",
       "clubCode": "HQLHFK",
       "president": "Full Moon 1",
       "citiesCount": null
     },
     {
-      "elo": 6340,
+      "elo": 6421,
+      "club": "FoW Made In Brazil",
+      "clubCode": "JJTDHF",
+      "president": "OC269",
+      "citiesCount": null
+    },
+    {
+      "elo": 6369,
       "club": "FoW Empress Enclave",
       "clubCode": "LDTRJR",
       "president": "Hot 2",
       "citiesCount": null
     },
     {
-      "elo": 6316,
-      "club": "FoW Fero's Legacy",
-      "clubCode": "QTTBRF",
-      "president": "CranBerry",
-      "citiesCount": null
-    },
-    {
-      "elo": 6303,
+      "elo": 6333,
       "club": "FoW Sentinels 4",
       "clubCode": "TNJJCH",
       "president": "Mrh 9",
@@ -152,25 +145,18 @@
       "citiesCount": null
     },
     {
+      "elo": 6288,
+      "club": "FoW Fero's Legacy",
+      "clubCode": "QTTBRF",
+      "president": "CranBerry",
+      "citiesCount": null
+    },
+    {
       "elo": 6276,
       "club": "FoW Blood Legion",
       "clubCode": "BTMMNQ",
       "president": "Casablanca",
       "citiesCount": null
-    },
-    {
-      "elo": 6266,
-      "club": "Force of War III",
-      "clubCode": "BKGGJL",
-      "president": "Celestra",
-      "citiesCount": 8
-    },
-    {
-      "elo": 6265,
-      "club": "Force of War VIII",
-      "clubCode": "MQKJMK",
-      "president": "At-2",
-      "citiesCount": 8
     },
     {
       "elo": 6260,
@@ -199,6 +185,20 @@
       "clubCode": "DNPGNR",
       "president": "Dec-2",
       "citiesCount": null
+    },
+    {
+      "elo": 6237,
+      "club": "Force of War III",
+      "clubCode": "BKGGJL",
+      "president": "Celestra",
+      "citiesCount": 8
+    },
+    {
+      "elo": 6235,
+      "club": "Force of War VIII",
+      "clubCode": "MQKJMK",
+      "president": "At-2",
+      "citiesCount": 8
     },
     {
       "elo": 6152,
