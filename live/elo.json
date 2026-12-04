@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-04T16:28:22.332Z",
+  "generated_at": "2026-12-04T17:25:03.665Z",
   "count": 86,
   "clubs": [
     {
@@ -348,7 +348,7 @@
       "citiesCount": 13
     },
     {
-      "elo": 5459,
+      "elo": 5489,
       "club": "FoW Neverland II",
       "clubCode": "BTDMNB",
       "president": "Ash-13",
