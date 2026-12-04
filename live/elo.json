@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-04T19:19:17.399Z",
+  "generated_at": "2026-12-04T19:39:39.666Z",
   "count": 86,
   "clubs": [
     {
@@ -163,7 +163,7 @@
       "club": "Force of War III",
       "clubCode": "BKGGJL",
       "president": "Celestra",
-      "citiesCount": 9
+      "citiesCount": 8
     },
     {
       "elo": 6265,
