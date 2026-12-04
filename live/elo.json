@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-04T23:53:40.209Z",
+  "generated_at": "2026-12-04T23:54:24.374Z",
   "count": 86,
   "clubs": [
     {
@@ -198,7 +198,7 @@
       "club": "Force of War VIII",
       "clubCode": "MQKJMK",
       "president": "At-2",
-      "citiesCount": 8
+      "citiesCount": 13
     },
     {
       "elo": 6152,
