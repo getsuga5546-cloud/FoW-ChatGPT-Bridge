@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-03T18:01:34.496Z",
+  "generated_at": "2026-12-04T06:01:08.550Z",
   "count": 86,
   "clubs": [
     {
@@ -212,21 +212,21 @@
       "club": "Twist Of Fate",
       "clubCode": "MNGBBC",
       "president": "n28.10 Oolong",
-      "citiesCount": 8
+      "citiesCount": 13
     },
     {
       "elo": 6044,
       "club": "FoW Berserker",
       "clubCode": "NFPJCN",
       "president": "11.25",
-      "citiesCount": 8
+      "citiesCount": 13
     },
     {
       "elo": 6030,
       "club": "FoW Regalia Realms",
       "clubCode": "RTMJML",
       "president": "CoCoa Peeble",
-      "citiesCount": 8
+      "citiesCount": 13
     },
     {
       "elo": 6002,
