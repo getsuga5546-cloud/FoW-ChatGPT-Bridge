@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-04T17:29:48.846Z",
+  "generated_at": "2026-12-04T17:30:12.589Z",
   "count": 86,
   "clubs": [
     {
@@ -320,6 +320,13 @@
       "citiesCount": 13
     },
     {
+      "elo": 5546,
+      "club": "FoW Eternal Wanderer 3",
+      "clubCode": "SDKHRT",
+      "president": "Ingot Landing",
+      "citiesCount": 13
+    },
+    {
       "elo": 5541,
       "club": "FoW Shooters",
       "clubCode": "MMPTBB",
@@ -331,13 +338,6 @@
       "club": "FoW Minotaurs",
       "clubCode": "DLBMTN",
       "president": "Princess Melo",
-      "citiesCount": 13
-    },
-    {
-      "elo": 5518,
-      "club": "FoW Eternal Wanderer 3",
-      "clubCode": "SDKHRT",
-      "president": "Ingot Landing",
       "citiesCount": 13
     },
     {
