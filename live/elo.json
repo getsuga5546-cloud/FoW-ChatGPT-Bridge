@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-04T13:16:33.480Z",
+  "generated_at": "2026-12-04T13:37:40.152Z",
   "count": 86,
   "clubs": [
     {
@@ -404,6 +404,13 @@
       "citiesCount": 13
     },
     {
+      "elo": 5362,
+      "club": "FoW Bartenders",
+      "clubCode": "QDJMRH",
+      "president": "FL-2",
+      "citiesCount": 13
+    },
+    {
       "elo": 5345,
       "club": "FoW Rocket Racoons",
       "clubCode": "GBCMTG",
@@ -418,10 +425,10 @@
       "citiesCount": null
     },
     {
-      "elo": 5333,
-      "club": "FoW Bartenders",
-      "clubCode": "QDJMRH",
-      "president": "FL-2",
+      "elo": 5342,
+      "club": "The FoW Beach House",
+      "clubCode": "QMGGFC",
+      "president": "MN 2",
       "citiesCount": 13
     },
     {
@@ -430,20 +437,6 @@
       "clubCode": "DQLBCD",
       "president": "X13",
       "citiesCount": 8
-    },
-    {
-      "elo": 5310,
-      "club": "The FoW Beach House",
-      "clubCode": "QMGGFC",
-      "president": "MN 2",
-      "citiesCount": 13
-    },
-    {
-      "elo": 5307,
-      "club": "Road to FoW",
-      "clubCode": "BHJJDD",
-      "president": "NightBloom",
-      "citiesCount": 13
     },
     {
       "elo": 5303,
@@ -467,18 +460,18 @@
       "citiesCount": 13
     },
     {
+      "elo": 5275,
+      "club": "Road to FoW",
+      "clubCode": "BHJJDD",
+      "president": "NightBloom",
+      "citiesCount": 13
+    },
+    {
       "elo": 5267,
       "club": "FoW Whitecap Bay",
       "clubCode": "TKPBKN",
       "president": "Lady Of Lightning",
       "citiesCount": 8
-    },
-    {
-      "elo": 5258,
-      "club": "FoW Imperial Legacy",
-      "clubCode": "HCFCRD",
-      "president": "May 2",
-      "citiesCount": 13
     },
     {
       "elo": 5255,
@@ -506,6 +499,13 @@
       "club": "FoW Firebirds",
       "clubCode": "MRRDRS",
       "president": "Altair",
+      "citiesCount": 13
+    },
+    {
+      "elo": 5229,
+      "club": "FoW Imperial Legacy",
+      "clubCode": "HCFCRD",
+      "president": "May 2",
       "citiesCount": 13
     },
     {
