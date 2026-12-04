@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-04T13:04:52.955Z",
+  "generated_at": "2026-12-04T13:15:36.053Z",
   "count": 86,
   "clubs": [
     {
@@ -292,10 +292,17 @@
       "citiesCount": 13
     },
     {
-      "elo": 5590,
+      "elo": 5621,
       "club": "FoW Ice Bears",
       "clubCode": "DFTHCS",
       "president": "July-1",
+      "citiesCount": 13
+    },
+    {
+      "elo": 5606,
+      "club": "Force Of War II",
+      "clubCode": "CGBHTG",
+      "president": "BarBerry",
       "citiesCount": 13
     },
     {
@@ -313,21 +320,14 @@
       "citiesCount": 13
     },
     {
-      "elo": 5574,
-      "club": "Force Of War II",
-      "clubCode": "CGBHTG",
-      "president": "BarBerry",
-      "citiesCount": 13
-    },
-    {
-      "elo": 5573,
+      "elo": 5541,
       "club": "FoW Shooters",
       "clubCode": "MMPTBB",
       "president": "shot 7",
       "citiesCount": 13
     },
     {
-      "elo": 5571,
+      "elo": 5540,
       "club": "FoW Minotaurs",
       "clubCode": "DLBMTN",
       "president": "Princess Melo",
@@ -341,14 +341,7 @@
       "citiesCount": 13
     },
     {
-      "elo": 5484,
-      "club": "FoW S34h3hs77u2h",
-      "clubCode": "LMKCMP",
-      "president": "s76 Honeysuckle",
-      "citiesCount": 13
-    },
-    {
-      "elo": 5468,
+      "elo": 5496,
       "club": "FoW Fyr",
       "clubCode": "DRRSHC",
       "president": "Apr-3",
@@ -359,6 +352,13 @@
       "club": "FoW Neverland II",
       "clubCode": "BTDMNB",
       "president": "Ash-13",
+      "citiesCount": 13
+    },
+    {
+      "elo": 5456,
+      "club": "FoW S34h3hs77u2h",
+      "clubCode": "LMKCMP",
+      "president": "s76 Honeysuckle",
       "citiesCount": 13
     },
     {
@@ -404,18 +404,25 @@
       "citiesCount": 13
     },
     {
-      "elo": 5373,
+      "elo": 5345,
       "club": "FoW Rocket Racoons",
       "clubCode": "GBCMTG",
       "president": "Queen Champ",
       "citiesCount": 13
     },
     {
-      "elo": 5316,
+      "elo": 5344,
       "club": "FoW CodeX",
       "clubCode": "QQTFQL",
       "president": "NightScorpion",
       "citiesCount": null
+    },
+    {
+      "elo": 5333,
+      "club": "FoW Bartenders",
+      "clubCode": "QDJMRH",
+      "president": "FL-2",
+      "citiesCount": 13
     },
     {
       "elo": 5314,
@@ -446,25 +453,11 @@
       "citiesCount": 25
     },
     {
-      "elo": 5302,
-      "club": "FoW Bartenders",
-      "clubCode": "QDJMRH",
-      "president": "FL-2",
-      "citiesCount": 13
-    },
-    {
       "elo": 5294,
       "club": "FoW Rhaezalix",
       "clubCode": "SJJJTR",
       "president": "OC20",
       "citiesCount": null
-    },
-    {
-      "elo": 5289,
-      "club": "FoW Imperial Legacy",
-      "clubCode": "HCFCRD",
-      "president": "May 2",
-      "citiesCount": 13
     },
     {
       "elo": 5282,
@@ -481,10 +474,24 @@
       "citiesCount": 8
     },
     {
+      "elo": 5258,
+      "club": "FoW Imperial Legacy",
+      "clubCode": "HCFCRD",
+      "president": "May 2",
+      "citiesCount": 13
+    },
+    {
       "elo": 5255,
       "club": "FoW Space Sheep",
       "clubCode": "DRKJDP",
       "president": "Navy",
+      "citiesCount": 13
+    },
+    {
+      "elo": 5250,
+      "club": "FoW Blue Crown",
+      "clubCode": "MGRRNS",
+      "president": "QC-1",
       "citiesCount": 13
     },
     {
@@ -502,20 +509,6 @@
       "citiesCount": 13
     },
     {
-      "elo": 5222,
-      "club": "FoW Blue Crown",
-      "clubCode": "MGRRNS",
-      "president": "QC-1",
-      "citiesCount": 13
-    },
-    {
-      "elo": 5216,
-      "club": "FoW Sweet Garden",
-      "clubCode": "TMRTCR",
-      "president": "PawStormX",
-      "citiesCount": null
-    },
-    {
       "elo": 5206,
       "club": "Force Of War V",
       "clubCode": "HRQQNR",
@@ -530,6 +523,13 @@
       "citiesCount": null
     },
     {
+      "elo": 5188,
+      "club": "FoW Sweet Garden",
+      "clubCode": "TMRTCR",
+      "president": "PawStormX",
+      "citiesCount": null
+    },
+    {
       "elo": 5175,
       "club": "FoW Tutelaries",
       "clubCode": "PRNNGT",
@@ -537,7 +537,7 @@
       "citiesCount": 13
     },
     {
-      "elo": 5144,
+      "elo": 5116,
       "club": "FoW Trailblazers",
       "clubCode": "GMQJNC",
       "president": "Jan 3",
