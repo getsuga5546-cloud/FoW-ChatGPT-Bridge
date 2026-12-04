@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-04T16:12:29.607Z",
+  "generated_at": "2026-12-04T16:12:37.765Z",
   "count": 86,
   "clubs": [
     {
@@ -236,17 +236,17 @@
       "citiesCount": 13
     },
     {
+      "elo": 5951,
+      "club": "FoW Eternal Wanderer ",
+      "clubCode": "RMRRCH",
+      "president": "42 Ingot",
+      "citiesCount": 13
+    },
+    {
       "elo": 5942,
       "club": "FoW Diamond Dust",
       "clubCode": "CSDCQC",
       "president": "IRIS-3",
-      "citiesCount": 13
-    },
-    {
-      "elo": 5923,
-      "club": "FoW Eternal Wanderer ",
-      "clubCode": "RMRRCH",
-      "president": "42 Ingot",
       "citiesCount": 13
     },
     {
@@ -264,7 +264,7 @@
       "citiesCount": 13
     },
     {
-      "elo": 5826,
+      "elo": 5798,
       "club": "FoW Hellblade",
       "clubCode": "QPNJJH",
       "president": "Auralis",
