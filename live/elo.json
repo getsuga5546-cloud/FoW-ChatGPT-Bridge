@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-04T12:40:01.757Z",
+  "generated_at": "2026-12-04T13:04:14.652Z",
   "count": 86,
   "clubs": [
     {
@@ -544,7 +544,7 @@
       "citiesCount": 13
     },
     {
-      "elo": 5140,
+      "elo": 5112,
       "club": "FoW BlackSite",
       "clubCode": "DRTNBL",
       "president": "Pearl",
