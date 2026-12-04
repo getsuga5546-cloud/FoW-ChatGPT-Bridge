@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-04T13:04:14.652Z",
+  "generated_at": "2026-12-04T13:04:52.955Z",
   "count": 86,
   "clubs": [
     {
@@ -481,6 +481,13 @@
       "citiesCount": 8
     },
     {
+      "elo": 5255,
+      "club": "FoW Space Sheep",
+      "clubCode": "DRKJDP",
+      "president": "Navy",
+      "citiesCount": 13
+    },
+    {
       "elo": 5248,
       "club": "The Drain",
       "clubCode": "MQFPBN",
@@ -492,13 +499,6 @@
       "club": "FoW Firebirds",
       "clubCode": "MRRDRS",
       "president": "Altair",
-      "citiesCount": 13
-    },
-    {
-      "elo": 5227,
-      "club": "FoW Space Sheep",
-      "clubCode": "DRKJDP",
-      "president": "Navy",
       "citiesCount": 13
     },
     {
