@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-04T16:10:38.443Z",
+  "generated_at": "2026-12-04T16:12:29.607Z",
   "count": 86,
   "clubs": [
     {
@@ -201,35 +201,35 @@
       "citiesCount": null
     },
     {
-      "elo": 6123,
+      "elo": 6152,
       "club": "Force Of War VII",
       "clubCode": "GPDKRS",
       "president": "Aug-2",
       "citiesCount": 13
     },
     {
-      "elo": 6113,
+      "elo": 6143,
       "club": "Twist Of Fate",
       "clubCode": "MNGBBC",
       "president": "n28.10 Oolong",
       "citiesCount": 13
     },
     {
-      "elo": 6074,
+      "elo": 6044,
       "club": "FoW Berserker",
       "clubCode": "NFPJCN",
       "president": "11.25",
       "citiesCount": 13
     },
     {
-      "elo": 6059,
+      "elo": 6030,
       "club": "FoW Regalia Realms",
       "clubCode": "RTMJML",
       "president": "CoCoa Peeble",
       "citiesCount": 13
     },
     {
-      "elo": 5972,
+      "elo": 6002,
       "club": "FoW Icebears Drei",
       "clubCode": "CCGQHQ",
       "president": "MRH2",
@@ -243,17 +243,24 @@
       "citiesCount": 13
     },
     {
-      "elo": 5928,
+      "elo": 5923,
+      "club": "FoW Eternal Wanderer ",
+      "clubCode": "RMRRCH",
+      "president": "42 Ingot",
+      "citiesCount": 13
+    },
+    {
+      "elo": 5898,
       "club": "FoW Stranger Things",
       "clubCode": "NHTMMJ",
       "president": "Rigel",
       "citiesCount": 13
     },
     {
-      "elo": 5923,
-      "club": "FoW Eternal Wanderer ",
-      "clubCode": "RMRRCH",
-      "president": "42 Ingot",
+      "elo": 5830,
+      "club": "Force of War IX",
+      "clubCode": "HGNMSM",
+      "president": "Uranium",
       "citiesCount": 13
     },
     {
@@ -264,28 +271,21 @@
       "citiesCount": 13
     },
     {
-      "elo": 5799,
-      "club": "Force of War IX",
-      "clubCode": "HGNMSM",
-      "president": "Uranium",
-      "citiesCount": 13
-    },
-    {
-      "elo": 5782,
+      "elo": 5751,
       "club": "FoW Bope",
       "clubCode": "HDDKRN",
       "president": "Issac 32",
       "citiesCount": 13
     },
     {
-      "elo": 5706,
+      "elo": 5734,
       "club": "FoW Encore Racoons",
       "clubCode": "DRCQRR",
       "president": "Wn-3",
       "citiesCount": 13
     },
     {
-      "elo": 5704,
+      "elo": 5732,
       "club": "FoW Soul Guard",
       "clubCode": "BBGPGR",
       "president": "June 2",
@@ -306,17 +306,17 @@
       "citiesCount": 13
     },
     {
-      "elo": 5606,
-      "club": "Force Of War II",
-      "clubCode": "CGBHTG",
-      "president": "BarBerry",
-      "citiesCount": 13
-    },
-    {
       "elo": 5579,
       "club": "FoW Sentinels",
       "clubCode": "LNDGDP",
       "president": "Mahkota 3",
+      "citiesCount": 13
+    },
+    {
+      "elo": 5578,
+      "club": "Force Of War II",
+      "clubCode": "CGBHTG",
+      "president": "BarBerry",
       "citiesCount": 13
     },
     {
