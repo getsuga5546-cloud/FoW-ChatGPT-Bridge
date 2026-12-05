@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-05T21:56:05.582Z",
+  "generated_at": "2026-12-05T23:01:30.286Z",
   "count": 86,
   "clubs": [
     {
@@ -68,7 +68,7 @@
       "citiesCount": null
     },
     {
-      "elo": 6574,
+      "elo": 6602,
       "club": "Force of War IV",
       "clubCode": "RLBLPB",
       "president": "FL 13",
@@ -82,31 +82,31 @@
       "citiesCount": null
     },
     {
-      "elo": 6486,
-      "club": "FoW Flower Garden",
-      "clubCode": "NJPHDJ",
-      "president": "1445",
-      "citiesCount": null
-    },
-    {
-      "elo": 6470,
+      "elo": 6501,
       "club": "FoW Sobrenatural BR7",
       "clubCode": "HQLHFK",
       "president": "Full Moon 1",
       "citiesCount": null
     },
     {
-      "elo": 6448,
-      "club": "FoW Made In Brazil",
-      "clubCode": "JJTDHF",
-      "president": "OC269",
+      "elo": 6458,
+      "club": "FoW Flower Garden",
+      "clubCode": "NJPHDJ",
+      "president": "1445",
       "citiesCount": null
     },
     {
-      "elo": 6401,
+      "elo": 6430,
       "club": "FoW Empress Enclave",
       "clubCode": "LDTRJR",
       "president": "Hot 2",
+      "citiesCount": null
+    },
+    {
+      "elo": 6417,
+      "club": "FoW Made In Brazil",
+      "clubCode": "JJTDHF",
+      "president": "OC269",
       "citiesCount": null
     },
     {
@@ -117,7 +117,7 @@
       "citiesCount": null
     },
     {
-      "elo": 6334,
+      "elo": 6305,
       "club": "FoW RascalRacoons",
       "clubCode": "GLTKGG",
       "president": "Mercury",
