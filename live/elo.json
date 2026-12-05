@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-05T03:04:40.776Z",
+  "generated_at": "2026-12-05T04:43:48.630Z",
   "count": 86,
   "clubs": [
     {
@@ -61,49 +61,49 @@
       "citiesCount": null
     },
     {
-      "elo": 6635,
+      "elo": 6667,
       "club": "FoW Sobrenatural BR3",
       "clubCode": "TGPNJJ",
       "president": "RLG 337",
       "citiesCount": null
     },
     {
-      "elo": 6633,
+      "elo": 6601,
       "club": "FoW Royal Abattoir",
       "clubCode": "LDQSQM",
       "president": "Steakopolis",
       "citiesCount": null
     },
     {
-      "elo": 6542,
+      "elo": 6572,
       "club": "Force of War IV",
       "clubCode": "RLBLPB",
       "president": "FL 13",
       "citiesCount": null
     },
     {
-      "elo": 6488,
-      "club": "FoW Flower Garden",
-      "clubCode": "NJPHDJ",
-      "president": "1445",
-      "citiesCount": null
-    },
-    {
-      "elo": 6440,
+      "elo": 6469,
       "club": "FoW Sobrenatural BR7",
       "clubCode": "HQLHFK",
       "president": "Full Moon 1",
       "citiesCount": null
     },
     {
-      "elo": 6421,
+      "elo": 6458,
+      "club": "FoW Flower Garden",
+      "clubCode": "NJPHDJ",
+      "president": "1445",
+      "citiesCount": null
+    },
+    {
+      "elo": 6449,
       "club": "FoW Made In Brazil",
       "clubCode": "JJTDHF",
       "president": "OC269",
       "citiesCount": null
     },
     {
-      "elo": 6369,
+      "elo": 6340,
       "club": "FoW Empress Enclave",
       "clubCode": "LDTRJR",
       "president": "Hot 2",
@@ -111,51 +111,44 @@
     },
     {
       "elo": 6333,
-      "club": "FoW Sentinels 4",
-      "clubCode": "TNJJCH",
-      "president": "Mrh 9",
-      "citiesCount": null
-    },
-    {
-      "elo": 6303,
       "club": "FoW RascalRacoons",
       "clubCode": "GLTKGG",
       "president": "Mercury",
       "citiesCount": null
     },
     {
-      "elo": 6302,
+      "elo": 6332,
       "club": "FoW RingoRacoons",
       "clubCode": "PLCJKH",
       "president": "SP-2",
       "citiesCount": null
     },
     {
-      "elo": 6297,
+      "elo": 6327,
       "club": "FoW Jewelry Brigade",
       "clubCode": "QCLNMD",
       "president": "BP-2",
       "citiesCount": null
     },
     {
-      "elo": 6294,
+      "elo": 6324,
       "club": "FoW Eternal Crown",
       "clubCode": "NFLDLC",
       "president": "MY-6",
       "citiesCount": null
     },
     {
-      "elo": 6288,
+      "elo": 6319,
       "club": "FoW Fero's Legacy",
       "clubCode": "QTTBRF",
       "president": "CranBerry",
       "citiesCount": null
     },
     {
-      "elo": 6276,
-      "club": "FoW Blood Legion",
-      "clubCode": "BTMMNQ",
-      "president": "Casablanca",
+      "elo": 6305,
+      "club": "FoW Sentinels 4",
+      "clubCode": "TNJJCH",
+      "president": "Mrh 9",
       "citiesCount": null
     },
     {
@@ -173,28 +166,35 @@
       "citiesCount": 13
     },
     {
-      "elo": 6260,
+      "elo": 6245,
+      "club": "FoW Blood Legion",
+      "clubCode": "BTMMNQ",
+      "president": "Casablanca",
+      "citiesCount": null
+    },
+    {
+      "elo": 6230,
       "club": "FoW Warmonger Bulls",
       "clubCode": "SQBDQT",
       "president": "WarHawk",
       "citiesCount": null
     },
     {
-      "elo": 6252,
+      "elo": 6222,
       "club": "FoW Neverland",
       "clubCode": "SFBLPJ",
       "president": "ASH2",
       "citiesCount": null
     },
     {
-      "elo": 6252,
+      "elo": 6222,
       "club": "FoW Peace Keeper",
       "clubCode": "CFSNDK",
       "president": "Mahkota 2",
       "citiesCount": null
     },
     {
-      "elo": 6250,
+      "elo": 6220,
       "club": "Force of War VI",
       "clubCode": "DNPGNR",
       "president": "Dec-2",
