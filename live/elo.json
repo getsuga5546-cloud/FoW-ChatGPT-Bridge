@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-05T09:26:40.423Z",
+  "generated_at": "2026-12-05T09:39:50.380Z",
   "count": 86,
   "clubs": [
     {
@@ -191,7 +191,7 @@
       "club": "FoW Peace Keeper",
       "clubCode": "CFSNDK",
       "president": "Mahkota 2",
-      "citiesCount": null
+      "citiesCount": 13
     },
     {
       "elo": 6220,
