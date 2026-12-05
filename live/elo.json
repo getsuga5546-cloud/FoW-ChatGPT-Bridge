@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-05T15:27:38.764Z",
+  "generated_at": "2026-12-05T16:59:22.660Z",
   "count": 86,
   "clubs": [
     {
@@ -292,31 +292,31 @@
       "citiesCount": 13
     },
     {
-      "elo": 5596,
-      "club": "FoW Ice Bears",
-      "clubCode": "DFTHCS",
-      "president": "July-1",
-      "citiesCount": 13
-    },
-    {
-      "elo": 5596,
+      "elo": 5627,
       "club": "FoW Minotaurs",
       "clubCode": "DLBMTN",
       "president": "Princess Melo",
       "citiesCount": 13
     },
     {
-      "elo": 5579,
+      "elo": 5611,
       "club": "FoW Sentinels",
       "clubCode": "LNDGDP",
       "president": "Mahkota 3",
       "citiesCount": 13
     },
     {
-      "elo": 5577,
-      "club": "Force Of War II",
-      "clubCode": "CGBHTG",
-      "president": "BarBerry",
+      "elo": 5598,
+      "club": "FoW Shooters",
+      "clubCode": "MMPTBB",
+      "president": "shot 7",
+      "citiesCount": 13
+    },
+    {
+      "elo": 5596,
+      "club": "FoW Ice Bears",
+      "clubCode": "DFTHCS",
+      "president": "July-1",
       "citiesCount": 13
     },
     {
@@ -334,21 +334,14 @@
       "citiesCount": 13
     },
     {
-      "elo": 5570,
-      "club": "FoW Shooters",
-      "clubCode": "MMPTBB",
-      "president": "shot 7",
+      "elo": 5545,
+      "club": "Force Of War II",
+      "clubCode": "CGBHTG",
+      "president": "BarBerry",
       "citiesCount": 13
     },
     {
-      "elo": 5471,
-      "club": "FoW Sentinels 5",
-      "clubCode": "JFPTQP",
-      "president": "S5 Prez",
-      "citiesCount": 13
-    },
-    {
-      "elo": 5460,
+      "elo": 5490,
       "club": "FoW Neverland II",
       "clubCode": "BTDMNB",
       "president": "Ash-13",
@@ -359,6 +352,13 @@
       "club": "FoW S34h3hs77u2h",
       "clubCode": "LMKCMP",
       "president": "s76 Honeysuckle",
+      "citiesCount": 13
+    },
+    {
+      "elo": 5443,
+      "club": "FoW Sentinels 5",
+      "clubCode": "JFPTQP",
+      "president": "S5 Prez",
       "citiesCount": 13
     },
     {
