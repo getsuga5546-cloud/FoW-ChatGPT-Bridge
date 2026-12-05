@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-05T06:30:39.129Z",
+  "generated_at": "2026-12-05T07:17:52.165Z",
   "count": 86,
   "clubs": [
     {
@@ -376,6 +376,13 @@
       "citiesCount": 13
     },
     {
+      "elo": 5426,
+      "club": "FoW Adeptus Astartes",
+      "clubCode": "HTMGCD",
+      "president": "Issac 27",
+      "citiesCount": 13
+    },
+    {
       "elo": 5420,
       "club": "FoW Eternal Wanderer 2",
       "clubCode": "RBLGNS",
@@ -383,38 +390,31 @@
       "citiesCount": 13
     },
     {
-      "elo": 5395,
-      "club": "FoW Adeptus Astartes",
-      "clubCode": "HTMGCD",
-      "president": "Issac 27",
-      "citiesCount": 13
-    },
-    {
-      "elo": 5377,
-      "club": "FoW Rocket Racoons",
-      "clubCode": "GBCMTG",
-      "president": "Queen Champ",
-      "citiesCount": 13
-    },
-    {
-      "elo": 5362,
+      "elo": 5390,
       "club": "FoW Bartenders",
       "clubCode": "QDJMRH",
       "president": "FL-2",
       "citiesCount": 13
     },
     {
-      "elo": 5346,
+      "elo": 5374,
       "club": "FoW IceBears Deux",
       "clubCode": "FDJKGL",
       "president": "IBS 8",
       "citiesCount": 13
     },
     {
-      "elo": 5345,
+      "elo": 5373,
       "club": "FoW Synédrion Xenon",
       "clubCode": "NFFJCN",
       "president": "Jan 9",
+      "citiesCount": 13
+    },
+    {
+      "elo": 5346,
+      "club": "FoW Rocket Racoons",
+      "clubCode": "GBCMTG",
+      "president": "Queen Champ",
       "citiesCount": 13
     },
     {
@@ -460,13 +460,6 @@
       "citiesCount": 13
     },
     {
-      "elo": 5275,
-      "club": "Road to FoW",
-      "clubCode": "BHJJDD",
-      "president": "NightBloom",
-      "citiesCount": 13
-    },
-    {
       "elo": 5267,
       "club": "FoW Whitecap Bay",
       "clubCode": "TKPBKN",
@@ -474,25 +467,18 @@
       "citiesCount": 8
     },
     {
-      "elo": 5255,
-      "club": "FoW Space Sheep",
-      "clubCode": "DRKJDP",
-      "president": "Navy",
-      "citiesCount": 13
-    },
-    {
-      "elo": 5250,
-      "club": "FoW Blue Crown",
-      "clubCode": "MGRRNS",
-      "president": "QC-1",
-      "citiesCount": 13
-    },
-    {
       "elo": 5248,
       "club": "The Drain",
       "clubCode": "MQFPBN",
       "president": "July-12",
       "citiesCount": 10
+    },
+    {
+      "elo": 5247,
+      "club": "Road to FoW",
+      "clubCode": "BHJJDD",
+      "president": "NightBloom",
+      "citiesCount": 13
     },
     {
       "elo": 5241,
@@ -506,6 +492,20 @@
       "club": "FoW Imperial Legacy",
       "clubCode": "HCFCRD",
       "president": "May 2",
+      "citiesCount": 13
+    },
+    {
+      "elo": 5227,
+      "club": "FoW Space Sheep",
+      "clubCode": "DRKJDP",
+      "president": "Navy",
+      "citiesCount": 13
+    },
+    {
+      "elo": 5222,
+      "club": "FoW Blue Crown",
+      "clubCode": "MGRRNS",
+      "president": "QC-1",
       "citiesCount": 13
     },
     {
