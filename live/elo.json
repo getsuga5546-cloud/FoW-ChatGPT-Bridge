@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-05T07:17:52.165Z",
+  "generated_at": "2026-12-05T09:26:40.423Z",
   "count": 86,
   "clubs": [
     {
@@ -61,7 +61,7 @@
       "citiesCount": null
     },
     {
-      "elo": 6667,
+      "elo": 6695,
       "club": "FoW Sobrenatural BR3",
       "clubCode": "TGPNJJ",
       "president": "RLG 337",
@@ -75,14 +75,14 @@
       "citiesCount": null
     },
     {
-      "elo": 6572,
+      "elo": 6544,
       "club": "Force of War IV",
       "clubCode": "RLBLPB",
       "president": "FL 13",
       "citiesCount": null
     },
     {
-      "elo": 6469,
+      "elo": 6500,
       "club": "FoW Sobrenatural BR7",
       "clubCode": "HQLHFK",
       "president": "Full Moon 1",
@@ -96,28 +96,28 @@
       "citiesCount": null
     },
     {
-      "elo": 6449,
+      "elo": 6418,
       "club": "FoW Made In Brazil",
       "clubCode": "JJTDHF",
       "president": "OC269",
       "citiesCount": null
     },
     {
-      "elo": 6340,
+      "elo": 6371,
       "club": "FoW Empress Enclave",
       "clubCode": "LDTRJR",
       "president": "Hot 2",
       "citiesCount": null
     },
     {
-      "elo": 6333,
+      "elo": 6364,
       "club": "FoW RascalRacoons",
       "clubCode": "GLTKGG",
       "president": "Mercury",
       "citiesCount": null
     },
     {
-      "elo": 6332,
+      "elo": 6363,
       "club": "FoW RingoRacoons",
       "clubCode": "PLCJKH",
       "president": "SP-2",
@@ -131,21 +131,21 @@
       "citiesCount": null
     },
     {
-      "elo": 6324,
+      "elo": 6293,
       "club": "FoW Eternal Crown",
       "clubCode": "NFLDLC",
       "president": "MY-6",
       "citiesCount": null
     },
     {
-      "elo": 6319,
+      "elo": 6288,
       "club": "FoW Fero's Legacy",
       "clubCode": "QTTBRF",
       "president": "CranBerry",
       "citiesCount": null
     },
     {
-      "elo": 6305,
+      "elo": 6274,
       "club": "FoW Sentinels 4",
       "clubCode": "TNJJCH",
       "president": "Mrh 9",
