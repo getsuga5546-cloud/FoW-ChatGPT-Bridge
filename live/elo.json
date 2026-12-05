@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-05T02:26:12.654Z",
+  "generated_at": "2026-12-05T03:04:40.776Z",
   "count": 86,
   "clubs": [
     {
@@ -390,6 +390,13 @@
       "citiesCount": 13
     },
     {
+      "elo": 5377,
+      "club": "FoW Rocket Racoons",
+      "clubCode": "GBCMTG",
+      "president": "Queen Champ",
+      "citiesCount": 13
+    },
+    {
       "elo": 5362,
       "club": "FoW Bartenders",
       "clubCode": "QDJMRH",
@@ -408,13 +415,6 @@
       "club": "FoW Synédrion Xenon",
       "clubCode": "NFFJCN",
       "president": "Jan 9",
-      "citiesCount": 13
-    },
-    {
-      "elo": 5345,
-      "club": "FoW Rocket Racoons",
-      "clubCode": "GBCMTG",
-      "president": "Queen Champ",
       "citiesCount": 13
     },
     {
