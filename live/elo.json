@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-05T16:59:22.660Z",
+  "generated_at": "2026-12-05T17:00:13.576Z",
   "count": 86,
   "clubs": [
     {
@@ -327,17 +327,17 @@
       "citiesCount": 13
     },
     {
-      "elo": 5574,
-      "club": "FoW Eternal Wanderer 3",
-      "clubCode": "SDKHRT",
-      "president": "Ingot Landing",
-      "citiesCount": 13
-    },
-    {
       "elo": 5545,
       "club": "Force Of War II",
       "clubCode": "CGBHTG",
       "president": "BarBerry",
+      "citiesCount": 13
+    },
+    {
+      "elo": 5543,
+      "club": "FoW Eternal Wanderer 3",
+      "clubCode": "SDKHRT",
+      "president": "Ingot Landing",
       "citiesCount": 13
     },
     {
@@ -383,7 +383,7 @@
       "citiesCount": 13
     },
     {
-      "elo": 5420,
+      "elo": 5390,
       "club": "FoW Eternal Wanderer 2",
       "clubCode": "RBLGNS",
       "president": "764",
