@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-05T21:22:21.239Z",
+  "generated_at": "2026-12-05T21:56:05.582Z",
   "count": 86,
   "clubs": [
     {
@@ -61,70 +61,70 @@
       "citiesCount": null
     },
     {
-      "elo": 6695,
+      "elo": 6723,
       "club": "FoW Sobrenatural BR3",
       "clubCode": "TGPNJJ",
       "president": "RLG 337",
       "citiesCount": null
     },
     {
-      "elo": 6601,
-      "club": "FoW Royal Abattoir",
-      "clubCode": "LDQSQM",
-      "president": "Steakopolis",
-      "citiesCount": null
-    },
-    {
-      "elo": 6544,
+      "elo": 6574,
       "club": "Force of War IV",
       "clubCode": "RLBLPB",
       "president": "FL 13",
       "citiesCount": null
     },
     {
-      "elo": 6500,
-      "club": "FoW Sobrenatural BR7",
-      "clubCode": "HQLHFK",
-      "president": "Full Moon 1",
+      "elo": 6573,
+      "club": "FoW Royal Abattoir",
+      "clubCode": "LDQSQM",
+      "president": "Steakopolis",
       "citiesCount": null
     },
     {
-      "elo": 6458,
+      "elo": 6486,
       "club": "FoW Flower Garden",
       "clubCode": "NJPHDJ",
       "president": "1445",
       "citiesCount": null
     },
     {
-      "elo": 6418,
+      "elo": 6470,
+      "club": "FoW Sobrenatural BR7",
+      "clubCode": "HQLHFK",
+      "president": "Full Moon 1",
+      "citiesCount": null
+    },
+    {
+      "elo": 6448,
       "club": "FoW Made In Brazil",
       "clubCode": "JJTDHF",
       "president": "OC269",
       "citiesCount": null
     },
     {
-      "elo": 6371,
+      "elo": 6401,
       "club": "FoW Empress Enclave",
       "clubCode": "LDTRJR",
       "president": "Hot 2",
       "citiesCount": null
     },
     {
-      "elo": 6364,
-      "club": "FoW RascalRacoons",
-      "clubCode": "GLTKGG",
-      "president": "Mercury",
-      "citiesCount": null
-    },
-    {
-      "elo": 6363,
+      "elo": 6335,
       "club": "FoW RingoRacoons",
       "clubCode": "PLCJKH",
       "president": "SP-2",
       "citiesCount": null
     },
     {
-      "elo": 6327,
+      "elo": 6334,
+      "club": "FoW RascalRacoons",
+      "clubCode": "GLTKGG",
+      "president": "Mercury",
+      "citiesCount": null
+    },
+    {
+      "elo": 6297,
       "club": "FoW Jewelry Brigade",
       "clubCode": "QCLNMD",
       "president": "BP-2",
