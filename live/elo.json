@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-05T09:39:50.380Z",
+  "generated_at": "2026-12-05T09:41:00.268Z",
   "count": 86,
   "clubs": [
     {
@@ -184,7 +184,7 @@
       "club": "FoW Neverland",
       "clubCode": "SFBLPJ",
       "president": "ASH2",
-      "citiesCount": null
+      "citiesCount": 13
     },
     {
       "elo": 6222,
