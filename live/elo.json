@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-05T02:25:31.556Z",
+  "generated_at": "2026-12-05T02:26:12.654Z",
   "count": 86,
   "clubs": [
     {
@@ -299,13 +299,6 @@
       "citiesCount": 13
     },
     {
-      "elo": 5608,
-      "club": "FoW Sentinel 3",
-      "clubCode": "GMPLQL",
-      "president": "Hokusai 20",
-      "citiesCount": 13
-    },
-    {
       "elo": 5606,
       "club": "Force Of War II",
       "clubCode": "CGBHTG",
@@ -324,6 +317,13 @@
       "club": "FoW Sentinels",
       "clubCode": "LNDGDP",
       "president": "Mahkota 3",
+      "citiesCount": 13
+    },
+    {
+      "elo": 5577,
+      "club": "FoW Sentinel 3",
+      "clubCode": "GMPLQL",
+      "president": "Hokusai 20",
       "citiesCount": 13
     },
     {
