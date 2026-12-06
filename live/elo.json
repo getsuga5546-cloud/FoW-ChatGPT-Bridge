@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-06T03:50:09.845Z",
+  "generated_at": "2026-12-06T03:53:53.573Z",
   "count": 86,
   "clubs": [
     {
@@ -222,17 +222,17 @@
       "citiesCount": 13
     },
     {
+      "elo": 6017,
+      "club": "FoW Stranger Things",
+      "clubCode": "NHTMMJ",
+      "president": "Rigel",
+      "citiesCount": 13
+    },
+    {
       "elo": 6001,
       "club": "FoW Regalia Realms",
       "clubCode": "RTMJML",
       "president": "CoCoa Peeble",
-      "citiesCount": 13
-    },
-    {
-      "elo": 5988,
-      "club": "FoW Stranger Things",
-      "clubCode": "NHTMMJ",
-      "president": "Rigel",
       "citiesCount": 13
     },
     {
@@ -243,17 +243,17 @@
       "citiesCount": 13
     },
     {
-      "elo": 5919,
-      "club": "FoW Eternal Wanderer ",
-      "clubCode": "RMRRCH",
-      "president": "42 Ingot",
-      "citiesCount": 13
-    },
-    {
       "elo": 5892,
       "club": "Force of War IX",
       "clubCode": "HGNMSM",
       "president": "Uranium",
+      "citiesCount": 13
+    },
+    {
+      "elo": 5890,
+      "club": "FoW Eternal Wanderer ",
+      "clubCode": "RMRRCH",
+      "president": "42 Ingot",
       "citiesCount": 13
     },
     {
