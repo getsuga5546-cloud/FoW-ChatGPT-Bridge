@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-06T17:26:54.218Z",
+  "generated_at": "2026-12-06T21:43:30.590Z",
   "count": 86,
   "clubs": [
     {
@@ -68,17 +68,17 @@
       "citiesCount": null
     },
     {
+      "elo": 6631,
+      "club": "FoW Royal Abattoir",
+      "clubCode": "LDQSQM",
+      "president": "Steakopolis",
+      "citiesCount": null
+    },
+    {
       "elo": 6630,
       "club": "Force of War IV",
       "clubCode": "RLBLPB",
       "president": "FL 13",
-      "citiesCount": null
-    },
-    {
-      "elo": 6602,
-      "club": "FoW Royal Abattoir",
-      "clubCode": "LDQSQM",
-      "president": "Steakopolis",
       "citiesCount": null
     },
     {
@@ -89,7 +89,7 @@
       "citiesCount": null
     },
     {
-      "elo": 6491,
+      "elo": 6519,
       "club": "FoW Flower Garden",
       "clubCode": "NJPHDJ",
       "president": "1445",
