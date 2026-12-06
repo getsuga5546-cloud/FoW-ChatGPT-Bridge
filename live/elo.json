@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-06T04:23:05.273Z",
+  "generated_at": "2026-12-06T05:48:45.871Z",
   "count": 86,
   "clubs": [
     {
@@ -103,28 +103,28 @@
       "citiesCount": null
     },
     {
-      "elo": 6387,
+      "elo": 6415,
       "club": "FoW Made In Brazil",
       "clubCode": "JJTDHF",
       "president": "OC269",
       "citiesCount": null
     },
     {
-      "elo": 6307,
+      "elo": 6337,
       "club": "FoW RingoRacoons",
       "clubCode": "PLCJKH",
       "president": "SP-2",
       "citiesCount": null
     },
     {
-      "elo": 6305,
+      "elo": 6335,
       "club": "FoW RascalRacoons",
       "clubCode": "GLTKGG",
       "president": "Mercury",
       "citiesCount": null
     },
     {
-      "elo": 6297,
+      "elo": 6328,
       "club": "FoW Jewelry Brigade",
       "clubCode": "QCLNMD",
       "president": "BP-2",
@@ -138,20 +138,6 @@
       "citiesCount": null
     },
     {
-      "elo": 6288,
-      "club": "FoW Fero's Legacy",
-      "clubCode": "QTTBRF",
-      "president": "CranBerry",
-      "citiesCount": null
-    },
-    {
-      "elo": 6274,
-      "club": "FoW Sentinels 4",
-      "clubCode": "TNJJCH",
-      "president": "Mrh 9",
-      "citiesCount": null
-    },
-    {
       "elo": 6273,
       "club": "FoW Blood Legion",
       "clubCode": "BTMMNQ",
@@ -159,18 +145,11 @@
       "citiesCount": null
     },
     {
-      "elo": 6265,
-      "club": "Force of War III",
-      "clubCode": "BKGGJL",
-      "president": "Celestra",
-      "citiesCount": 13
-    },
-    {
-      "elo": 6263,
-      "club": "Force of War VIII",
-      "clubCode": "MQKJMK",
-      "president": "At-2",
-      "citiesCount": 13
+      "elo": 6260,
+      "club": "FoW Fero's Legacy",
+      "clubCode": "QTTBRF",
+      "president": "CranBerry",
+      "citiesCount": null
     },
     {
       "elo": 6250,
@@ -192,6 +171,27 @@
       "clubCode": "DNPGNR",
       "president": "Dec-2",
       "citiesCount": null
+    },
+    {
+      "elo": 6243,
+      "club": "FoW Sentinels 4",
+      "clubCode": "TNJJCH",
+      "president": "Mrh 9",
+      "citiesCount": null
+    },
+    {
+      "elo": 6235,
+      "club": "Force of War III",
+      "clubCode": "BKGGJL",
+      "president": "Celestra",
+      "citiesCount": 13
+    },
+    {
+      "elo": 6233,
+      "club": "Force of War VIII",
+      "clubCode": "MQKJMK",
+      "president": "At-2",
+      "citiesCount": 13
     },
     {
       "elo": 6230,
