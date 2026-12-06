@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-06T07:32:33.654Z",
+  "generated_at": "2026-12-06T08:05:38.158Z",
   "count": 86,
   "clubs": [
     {
@@ -82,35 +82,35 @@
       "citiesCount": null
     },
     {
-      "elo": 6488,
+      "elo": 6519,
       "club": "FoW Flower Garden",
       "clubCode": "NJPHDJ",
       "president": "1445",
       "citiesCount": null
     },
     {
-      "elo": 6472,
+      "elo": 6501,
       "club": "FoW Sobrenatural BR7",
       "clubCode": "HQLHFK",
       "president": "Full Moon 1",
       "citiesCount": null
     },
     {
-      "elo": 6458,
+      "elo": 6427,
       "club": "FoW Empress Enclave",
       "clubCode": "LDTRJR",
       "president": "Hot 2",
       "citiesCount": null
     },
     {
-      "elo": 6415,
+      "elo": 6386,
       "club": "FoW Made In Brazil",
       "clubCode": "JJTDHF",
       "president": "OC269",
       "citiesCount": null
     },
     {
-      "elo": 6337,
+      "elo": 6369,
       "club": "FoW RingoRacoons",
       "clubCode": "PLCJKH",
       "president": "SP-2",
@@ -124,7 +124,7 @@
       "citiesCount": null
     },
     {
-      "elo": 6328,
+      "elo": 6296,
       "club": "FoW Jewelry Brigade",
       "clubCode": "QCLNMD",
       "president": "BP-2",
