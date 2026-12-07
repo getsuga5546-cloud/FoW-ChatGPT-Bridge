@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-07T04:40:05.843Z",
+  "generated_at": "2026-12-07T04:42:08.343Z",
   "count": 89,
   "clubs": [
     {
@@ -23,7 +23,7 @@
       "president": "1082",
       "elo": 6878,
       "clubCode": "CQNCPT",
-      "citiesCount": null
+      "citiesCount": 15
     },
     {
       "elo": 6876,
@@ -72,7 +72,7 @@
       "president": "RD 2315",
       "elo": 6766,
       "clubCode": "CFMFRF",
-      "citiesCount": null
+      "citiesCount": 14
     },
     {
       "elo": 6723,
@@ -86,7 +86,7 @@
       "president": "OC142",
       "elo": 6644,
       "clubCode": "PRBHMM",
-      "citiesCount": null
+      "citiesCount": 13
     },
     {
       "elo": 6631,
