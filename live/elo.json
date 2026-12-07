@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-07T04:33:30.724Z",
-  "count": 88,
+  "generated_at": "2026-12-07T04:40:05.843Z",
+  "count": 89,
   "clubs": [
     {
       "elo": 7066,
@@ -79,6 +79,13 @@
       "club": "FoW Sobrenatural BR3",
       "clubCode": "TGPNJJ",
       "president": "RLG 337",
+      "citiesCount": null
+    },
+    {
+      "club": "FoW Fuel",
+      "president": "OC142",
+      "elo": 6644,
+      "clubCode": "PRBHMM",
       "citiesCount": null
     },
     {
