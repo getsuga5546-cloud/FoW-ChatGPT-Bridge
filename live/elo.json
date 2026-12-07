@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-07T04:26:30.626Z",
-  "count": 87,
+  "generated_at": "2026-12-07T04:33:30.724Z",
+  "count": 88,
   "clubs": [
     {
       "elo": 7066,
@@ -17,6 +17,13 @@
       "clubCode": "KQHFPQ",
       "president": "X2",
       "citiesCount": 14
+    },
+    {
+      "club": "FoW Southern Charm",
+      "president": "1082",
+      "elo": 6878,
+      "clubCode": "CQNCPT",
+      "citiesCount": null
     },
     {
       "elo": 6876,
