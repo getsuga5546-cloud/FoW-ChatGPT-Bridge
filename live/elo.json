@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-07T22:58:22.000Z",
+  "generated_at": "2026-12-08T00:35:10.337Z",
   "count": 89,
   "clubs": [
     {
@@ -96,7 +96,7 @@
       "citiesCount": 13
     },
     {
-      "elo": 6578,
+      "elo": 6607,
       "club": "FoW Flower Garden",
       "clubCode": "NJPHDJ",
       "president": "1445",
@@ -110,28 +110,28 @@
       "citiesCount": null
     },
     {
-      "elo": 6505,
+      "elo": 6476,
       "club": "FoW Made In Brazil",
       "clubCode": "JJTDHF",
       "president": "OC269",
       "citiesCount": null
     },
     {
-      "elo": 6443,
+      "elo": 6473,
       "club": "FoW Sobrenatural BR7",
       "clubCode": "HQLHFK",
       "president": "Full Moon 1",
       "citiesCount": null
     },
     {
-      "elo": 6400,
+      "elo": 6370,
       "club": "FoW RingoRacoons",
       "clubCode": "PLCJKH",
       "president": "SP-2",
       "citiesCount": null
     },
     {
-      "elo": 6312,
+      "elo": 6343,
       "club": "FoW RascalRacoons",
       "clubCode": "GLTKGG",
       "president": "Mercury",
@@ -142,13 +142,6 @@
       "club": "FoW Jewelry Brigade",
       "clubCode": "QCLNMD",
       "president": "BP-2",
-      "citiesCount": null
-    },
-    {
-      "elo": 6293,
-      "club": "FoW Eternal Crown",
-      "clubCode": "NFLDLC",
-      "president": "MY-6",
       "citiesCount": null
     },
     {
@@ -178,6 +171,13 @@
       "clubCode": "BKGGJL",
       "president": "Celestra",
       "citiesCount": 13
+    },
+    {
+      "elo": 6262,
+      "club": "FoW Eternal Crown",
+      "clubCode": "NFLDLC",
+      "president": "MY-6",
+      "citiesCount": null
     },
     {
       "elo": 6261,
