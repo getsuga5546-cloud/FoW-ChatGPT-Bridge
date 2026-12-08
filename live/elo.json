@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-08T10:02:26.457Z",
+  "generated_at": "2026-12-08T10:08:24.857Z",
   "count": 89,
   "clubs": [
     {
@@ -68,7 +68,7 @@
       "citiesCount": null
     },
     {
-      "elo": 6721,
+      "elo": 6751,
       "club": "FoW Sobrenatural BR3",
       "clubCode": "TGPNJJ",
       "president": "RLG 337",
