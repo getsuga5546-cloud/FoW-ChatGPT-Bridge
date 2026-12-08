@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-08T19:39:25.414Z",
+  "generated_at": "2026-12-08T23:42:33.610Z",
   "count": 89,
   "clubs": [
     {
@@ -26,18 +26,18 @@
       "citiesCount": null
     },
     {
+      "elo": 6922,
+      "club": "Force Of Warmongers",
+      "clubCode": "KQLLHJ",
+      "president": "Warmongers Prez",
+      "citiesCount": null
+    },
+    {
       "club": "FoW Southern Charm",
       "president": "1082",
       "elo": 6910,
       "clubCode": "CQNCPT",
       "citiesCount": 15
-    },
-    {
-      "elo": 6893,
-      "club": "Force Of Warmongers",
-      "clubCode": "KQLLHJ",
-      "president": "Warmongers Prez",
-      "citiesCount": null
     },
     {
       "elo": 6877,
@@ -54,7 +54,7 @@
       "citiesCount": null
     },
     {
-      "elo": 6825,
+      "elo": 6796,
       "club": "FoW Ordem e Progresso",
       "clubCode": "QTTKPC",
       "president": "OC270",
