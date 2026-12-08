@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-08T15:26:21.752Z",
+  "generated_at": "2026-12-08T16:06:36.838Z",
   "count": 89,
   "clubs": [
     {
@@ -82,18 +82,18 @@
       "citiesCount": 14
     },
     {
+      "club": "FoW Fuel",
+      "president": "OC142",
+      "elo": 6675,
+      "clubCode": "PRBHMM",
+      "citiesCount": 13
+    },
+    {
       "elo": 6657,
       "club": "Force of War IV",
       "clubCode": "RLBLPB",
       "president": "FL 13",
       "citiesCount": null
-    },
-    {
-      "club": "FoW Fuel",
-      "president": "OC142",
-      "elo": 6647,
-      "clubCode": "PRBHMM",
-      "citiesCount": 13
     },
     {
       "elo": 6605,
