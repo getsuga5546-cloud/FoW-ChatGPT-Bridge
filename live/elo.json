@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-08T08:31:08.193Z",
+  "generated_at": "2026-12-08T10:02:26.457Z",
   "count": 89,
   "clubs": [
     {
@@ -40,17 +40,17 @@
       "citiesCount": null
     },
     {
-      "elo": 6863,
+      "elo": 6893,
       "club": "Force Of Warmongers",
       "clubCode": "KQLLHJ",
       "president": "Warmongers Prez",
       "citiesCount": null
     },
     {
-      "elo": 6810,
-      "club": "FoW Mystic Mages",
-      "clubCode": "NGTHMT",
-      "president": "Skorvazon",
+      "elo": 6805,
+      "club": "FoW Magslingers",
+      "clubCode": "JCTQHD",
+      "president": "FKR 25",
       "citiesCount": null
     },
     {
@@ -61,18 +61,11 @@
       "citiesCount": null
     },
     {
-      "elo": 6775,
-      "club": "FoW Magslingers",
-      "clubCode": "JCTQHD",
-      "president": "FKR 25",
+      "elo": 6780,
+      "club": "FoW Mystic Mages",
+      "clubCode": "NGTHMT",
+      "president": "Skorvazon",
       "citiesCount": null
-    },
-    {
-      "club": "FoW Full Throttle",
-      "president": "RD 2315",
-      "elo": 6739,
-      "clubCode": "CFMFRF",
-      "citiesCount": 14
     },
     {
       "elo": 6721,
@@ -82,18 +75,25 @@
       "citiesCount": null
     },
     {
-      "club": "FoW Fuel",
-      "president": "OC142",
-      "elo": 6677,
-      "clubCode": "PRBHMM",
-      "citiesCount": 13
+      "club": "FoW Full Throttle",
+      "president": "RD 2315",
+      "elo": 6709,
+      "clubCode": "CFMFRF",
+      "citiesCount": 14
     },
     {
-      "elo": 6658,
+      "elo": 6686,
       "club": "Force of War IV",
       "clubCode": "RLBLPB",
       "president": "FL 13",
       "citiesCount": null
+    },
+    {
+      "club": "FoW Fuel",
+      "president": "OC142",
+      "elo": 6647,
+      "clubCode": "PRBHMM",
+      "citiesCount": 13
     },
     {
       "elo": 6577,
@@ -103,10 +103,17 @@
       "citiesCount": null
     },
     {
-      "elo": 6570,
+      "elo": 6542,
       "club": "FoW Royal Abattoir",
       "clubCode": "LDQSQM",
       "president": "Steakopolis",
+      "citiesCount": null
+    },
+    {
+      "elo": 6477,
+      "club": "FoW Made In Brazil",
+      "clubCode": "JJTDHF",
+      "president": "OC269",
       "citiesCount": null
     },
     {
@@ -117,31 +124,17 @@
       "citiesCount": null
     },
     {
-      "elo": 6447,
-      "club": "FoW Made In Brazil",
-      "clubCode": "JJTDHF",
-      "president": "OC269",
-      "citiesCount": null
-    },
-    {
-      "elo": 6401,
+      "elo": 6371,
       "club": "FoW RingoRacoons",
       "clubCode": "PLCJKH",
       "president": "SP-2",
       "citiesCount": null
     },
     {
-      "elo": 6312,
+      "elo": 6343,
       "club": "FoW RascalRacoons",
       "clubCode": "GLTKGG",
       "president": "Mercury",
-      "citiesCount": null
-    },
-    {
-      "elo": 6296,
-      "club": "FoW Jewelry Brigade",
-      "clubCode": "QCLNMD",
-      "president": "BP-2",
       "citiesCount": null
     },
     {
@@ -177,6 +170,13 @@
       "club": "FoW Sentinels 4",
       "clubCode": "TNJJCH",
       "president": "Mrh 9",
+      "citiesCount": null
+    },
+    {
+      "elo": 6265,
+      "club": "FoW Jewelry Brigade",
+      "clubCode": "QCLNMD",
+      "president": "BP-2",
       "citiesCount": null
     },
     {
