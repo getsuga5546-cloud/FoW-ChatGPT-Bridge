@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-09T05:12:31.952Z",
+  "generated_at": "2026-12-09T06:08:25.807Z",
   "count": 89,
   "clubs": [
     {
@@ -313,13 +313,6 @@
       "citiesCount": 13
     },
     {
-      "elo": 5600,
-      "club": "FoW Minotaurs",
-      "clubCode": "DLBMTN",
-      "president": "Princess Melo",
-      "citiesCount": 13
-    },
-    {
       "elo": 5598,
       "club": "FoW Shooters",
       "clubCode": "MMPTBB",
@@ -331,6 +324,13 @@
       "club": "FoW Sentinels",
       "clubCode": "LNDGDP",
       "president": "Mahkota 3",
+      "citiesCount": 13
+    },
+    {
+      "elo": 5567,
+      "club": "FoW Minotaurs",
+      "clubCode": "DLBMTN",
+      "president": "Princess Melo",
       "citiesCount": 13
     },
     {
