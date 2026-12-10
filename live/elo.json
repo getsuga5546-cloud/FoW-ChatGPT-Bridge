@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-10T04:31:55.575Z",
+  "generated_at": "2026-12-10T07:00:02.855Z",
   "count": 89,
   "clubs": [
     {
@@ -33,10 +33,10 @@
       "citiesCount": null
     },
     {
-      "club": "FoW Southern Charm",
-      "president": "1082",
       "elo": 6909,
+      "club": "FoW Southern Charm",
       "clubCode": "CQNCPT",
+      "president": "1082",
       "citiesCount": 15
     },
     {
@@ -68,10 +68,10 @@
       "citiesCount": null
     },
     {
-      "club": "FoW Full Throttle",
-      "president": "RD 2315",
       "elo": 6740,
+      "club": "FoW Full Throttle",
       "clubCode": "CFMFRF",
+      "president": "RD 2315",
       "citiesCount": 14
     },
     {
@@ -96,10 +96,10 @@
       "citiesCount": null
     },
     {
-      "club": "FoW Fuel",
-      "president": "OC142",
       "elo": 6587,
+      "club": "FoW Fuel",
       "clubCode": "PRBHMM",
+      "president": "OC142",
       "citiesCount": 13
     },
     {
