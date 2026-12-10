@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-09T06:08:25.807Z",
+  "generated_at": "2026-12-10T04:31:55.575Z",
   "count": 89,
   "clubs": [
     {
@@ -12,7 +12,7 @@
       "citiesCount": 9
     },
     {
-      "elo": 7007,
+      "elo": 7036,
       "club": "FoW Evolution",
       "clubCode": "SPFLJH",
       "president": "Evo Prez",
@@ -26,38 +26,31 @@
       "citiesCount": 14
     },
     {
-      "club": "FoW Southern Charm",
-      "president": "1082",
-      "elo": 6938,
-      "clubCode": "CQNCPT",
-      "citiesCount": 15
-    },
-    {
-      "elo": 6936,
+      "elo": 6965,
       "club": "FoW Sobrenatural BR1",
       "clubCode": "KRMHFN",
       "president": "M 62",
       "citiesCount": null
     },
     {
-      "elo": 6866,
+      "club": "FoW Southern Charm",
+      "president": "1082",
+      "elo": 6909,
+      "clubCode": "CQNCPT",
+      "citiesCount": 15
+    },
+    {
+      "elo": 6895,
       "club": "Force Of Warmongers",
       "clubCode": "KQLLHJ",
       "president": "Warmongers Prez",
       "citiesCount": null
     },
     {
-      "elo": 6861,
+      "elo": 6832,
       "club": "FoW Magslingers",
       "clubCode": "JCTQHD",
       "president": "FKR 25",
-      "citiesCount": null
-    },
-    {
-      "elo": 6797,
-      "club": "FoW Ordem e Progresso",
-      "clubCode": "QTTKPC",
-      "president": "OC270",
       "citiesCount": null
     },
     {
@@ -68,18 +61,25 @@
       "citiesCount": null
     },
     {
-      "elo": 6722,
-      "club": "FoW Mystic Mages",
-      "clubCode": "NGTHMT",
-      "president": "Skorvazon",
+      "elo": 6768,
+      "club": "FoW Ordem e Progresso",
+      "clubCode": "QTTKPC",
+      "president": "OC270",
       "citiesCount": null
     },
     {
       "club": "FoW Full Throttle",
       "president": "RD 2315",
-      "elo": 6712,
+      "elo": 6740,
       "clubCode": "CFMFRF",
       "citiesCount": 14
+    },
+    {
+      "elo": 6722,
+      "club": "FoW Mystic Mages",
+      "clubCode": "NGTHMT",
+      "president": "Skorvazon",
+      "citiesCount": null
     },
     {
       "elo": 6687,
@@ -89,49 +89,49 @@
       "citiesCount": null
     },
     {
-      "club": "FoW Fuel",
-      "president": "OC142",
-      "elo": 6615,
-      "clubCode": "PRBHMM",
-      "citiesCount": 13
-    },
-    {
-      "elo": 6574,
+      "elo": 6605,
       "club": "FoW Flower Garden",
       "clubCode": "NJPHDJ",
       "president": "1445",
       "citiesCount": null
     },
     {
-      "elo": 6543,
+      "club": "FoW Fuel",
+      "president": "OC142",
+      "elo": 6587,
+      "clubCode": "PRBHMM",
+      "citiesCount": 13
+    },
+    {
+      "elo": 6512,
       "club": "FoW Royal Abattoir",
       "clubCode": "LDQSQM",
       "president": "Steakopolis",
       "citiesCount": null
     },
     {
-      "elo": 6484,
+      "elo": 6512,
       "club": "FoW Made In Brazil",
       "clubCode": "JJTDHF",
       "president": "OC269",
       "citiesCount": null
     },
     {
-      "elo": 6412,
+      "elo": 6440,
       "club": "FoW Sobrenatural BR7",
       "clubCode": "HQLHFK",
       "president": "Full Moon 1",
       "citiesCount": null
     },
     {
-      "elo": 6399,
+      "elo": 6371,
       "club": "FoW RingoRacoons",
       "clubCode": "PLCJKH",
       "president": "SP-2",
       "citiesCount": null
     },
     {
-      "elo": 6315,
+      "elo": 6287,
       "club": "FoW RascalRacoons",
       "clubCode": "GLTKGG",
       "president": "Mercury",
