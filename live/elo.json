@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-10T17:00:19.349Z",
+  "generated_at": "2026-12-10T17:03:55.675Z",
   "count": 89,
   "clubs": [
     {
-      "elo": 7097,
+      "elo": 7125,
       "club": "FORCE OF WAR",
       "clubCode": "GCHHLB",
       "president": "Felicity",
@@ -19,7 +19,7 @@
       "citiesCount": null
     },
     {
-      "elo": 7003,
+      "elo": 6975,
       "club": "Force of War X",
       "clubCode": "KQHFPQ",
       "president": "X2",
