@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-10T16:59:25.925Z",
+  "generated_at": "2026-12-10T17:00:19.349Z",
   "count": 89,
   "clubs": [
     {
@@ -222,17 +222,17 @@
       "citiesCount": 13
     },
     {
-      "elo": 6152,
-      "club": "Force Of War VII",
-      "clubCode": "GPDKRS",
-      "president": "Aug-2",
-      "citiesCount": 13
-    },
-    {
       "elo": 6130,
       "club": "FoW Berserker",
       "clubCode": "NFPJCN",
       "president": "11.25",
+      "citiesCount": 13
+    },
+    {
+      "elo": 6124,
+      "club": "Force Of War VII",
+      "clubCode": "GPDKRS",
+      "president": "Aug-2",
       "citiesCount": 13
     },
     {
