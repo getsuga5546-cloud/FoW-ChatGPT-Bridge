@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-10T17:03:55.675Z",
+  "generated_at": "2026-12-11T10:39:26.261Z",
   "count": 89,
   "clubs": [
     {
@@ -54,17 +54,17 @@
       "citiesCount": null
     },
     {
-      "elo": 6780,
-      "club": "FoW Sobrenatural BR3",
-      "clubCode": "TGPNJJ",
-      "president": "RLG 337",
-      "citiesCount": null
-    },
-    {
       "elo": 6768,
       "club": "FoW Ordem e Progresso",
       "clubCode": "QTTKPC",
       "president": "OC270",
+      "citiesCount": null
+    },
+    {
+      "elo": 6764,
+      "club": "FoW Sobrenatural BR3",
+      "clubCode": "TGPNJJ",
+      "president": "RLG 337",
       "citiesCount": null
     },
     {
