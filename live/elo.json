@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-13T06:43:51.233Z",
+  "generated_at": "2026-12-13T20:15:59.764Z",
   "count": 89,
   "clubs": [
     {
@@ -68,18 +68,18 @@
       "citiesCount": null
     },
     {
+      "elo": 6741,
+      "club": "FoW Full Throttle",
+      "clubCode": "CFMFRF",
+      "president": "RD 2315",
+      "citiesCount": 14
+    },
+    {
       "elo": 6722,
       "club": "FoW Mystic Mages",
       "clubCode": "NGTHMT",
       "president": "Feb 9",
       "citiesCount": null
-    },
-    {
-      "elo": 6712,
-      "club": "FoW Full Throttle",
-      "clubCode": "CFMFRF",
-      "president": "RD 2315",
-      "citiesCount": 14
     },
     {
       "elo": 6687,
@@ -89,35 +89,35 @@
       "citiesCount": null
     },
     {
-      "elo": 6636,
+      "elo": 6607,
       "club": "FoW Flower Garden",
       "clubCode": "NJPHDJ",
       "president": "1445",
       "citiesCount": null
     },
     {
-      "elo": 6556,
+      "elo": 6584,
       "club": "FoW Fuel",
       "clubCode": "PRBHMM",
       "president": "OC142",
       "citiesCount": 13
     },
     {
-      "elo": 6544,
+      "elo": 6573,
       "club": "FoW Royal Abattoir",
       "clubCode": "LDQSQM",
       "president": "Steakopolis",
       "citiesCount": null
     },
     {
-      "elo": 6480,
+      "elo": 6451,
       "club": "FoW Made In Brazil",
       "clubCode": "JJTDHF",
       "president": "OC269",
       "citiesCount": null
     },
     {
-      "elo": 6469,
+      "elo": 6441,
       "club": "FoW Sobrenatural BR7",
       "clubCode": "HQLHFK",
       "president": "Full Moon 1",
