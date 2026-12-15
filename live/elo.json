@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-15T05:23:24.332Z",
+  "generated_at": "2026-12-15T05:23:48.821Z",
   "count": 89,
   "clubs": [
     {
@@ -544,6 +544,13 @@
       "citiesCount": null
     },
     {
+      "elo": 5188,
+      "club": "FoW Sweet Garden",
+      "clubCode": "TMRTCR",
+      "president": "PawStormX",
+      "citiesCount": null
+    },
+    {
       "elo": 5176,
       "club": "FoW Tutelaries",
       "clubCode": "PRNNGT",
@@ -556,13 +563,6 @@
       "clubCode": "GMQJNC",
       "president": "Jan 3",
       "citiesCount": 13
-    },
-    {
-      "elo": 5158,
-      "club": "FoW Sweet Garden",
-      "clubCode": "TMRTCR",
-      "president": "PawStormX",
-      "citiesCount": null
     },
     {
       "elo": 5112,
