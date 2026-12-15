@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-15T06:44:03.584Z",
+  "generated_at": "2026-12-15T11:13:49.249Z",
   "count": 89,
   "clubs": [
     {
@@ -40,42 +40,49 @@
       "citiesCount": null
     },
     {
-      "elo": 6835,
+      "elo": 6865,
       "club": "Force Of Warmongers",
       "clubCode": "KQLLHJ",
       "president": "Warmongers Prez",
       "citiesCount": null
     },
     {
-      "elo": 6832,
+      "elo": 6861,
       "club": "FoW Magslingers",
       "clubCode": "JCTQHD",
       "president": "FKR 25",
       "citiesCount": null
     },
     {
-      "elo": 6798,
-      "club": "FoW Ordem e Progresso",
-      "clubCode": "QTTKPC",
-      "president": "OC270",
-      "citiesCount": null
-    },
-    {
-      "elo": 6771,
+      "elo": 6799,
       "club": "FoW Full Throttle",
       "clubCode": "CFMFRF",
       "president": "RD 2315",
       "citiesCount": 14
     },
     {
-      "elo": 6764,
+      "elo": 6768,
+      "club": "FoW Ordem e Progresso",
+      "clubCode": "QTTKPC",
+      "president": "OC270",
+      "citiesCount": null
+    },
+    {
+      "elo": 6735,
       "club": "FoW Sobrenatural BR3",
       "clubCode": "TGPNJJ",
       "president": "RLG 337",
       "citiesCount": null
     },
     {
-      "elo": 6692,
+      "elo": 6665,
+      "club": "FoW Flower Garden",
+      "clubCode": "NJPHDJ",
+      "president": "1445",
+      "citiesCount": null
+    },
+    {
+      "elo": 6664,
       "club": "FoW Mystic Mages",
       "clubCode": "NGTHMT",
       "president": "Feb 9",
@@ -89,13 +96,6 @@
       "citiesCount": null
     },
     {
-      "elo": 6637,
-      "club": "FoW Flower Garden",
-      "clubCode": "NJPHDJ",
-      "president": "1445",
-      "citiesCount": null
-    },
-    {
       "elo": 6612,
       "club": "FoW Fuel",
       "clubCode": "PRBHMM",
@@ -103,14 +103,14 @@
       "citiesCount": 13
     },
     {
-      "elo": 6543,
+      "elo": 6515,
       "club": "FoW Royal Abattoir",
       "clubCode": "LDQSQM",
       "president": "Steakopolis",
       "citiesCount": null
     },
     {
-      "elo": 6451,
+      "elo": 6479,
       "club": "FoW Made In Brazil",
       "clubCode": "JJTDHF",
       "president": "OC269",
@@ -124,7 +124,7 @@
       "citiesCount": null
     },
     {
-      "elo": 6370,
+      "elo": 6342,
       "club": "FoW RingoRacoons",
       "clubCode": "PLCJKH",
       "president": "SP-2",
