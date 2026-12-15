@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-14T23:25:55.264Z",
+  "generated_at": "2026-12-15T05:23:24.332Z",
   "count": 89,
   "clubs": [
     {
@@ -551,18 +551,18 @@
       "citiesCount": 13
     },
     {
+      "elo": 5172,
+      "club": "FoW Trailblazers",
+      "clubCode": "GMQJNC",
+      "president": "Jan 3",
+      "citiesCount": 13
+    },
+    {
       "elo": 5158,
       "club": "FoW Sweet Garden",
       "clubCode": "TMRTCR",
       "president": "PawStormX",
       "citiesCount": null
-    },
-    {
-      "elo": 5144,
-      "club": "FoW Trailblazers",
-      "clubCode": "GMQJNC",
-      "president": "Jan 3",
-      "citiesCount": 13
     },
     {
       "elo": 5112,
