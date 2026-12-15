@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-15T05:23:48.821Z",
+  "generated_at": "2026-12-15T05:24:09.445Z",
   "count": 89,
   "clubs": [
     {
@@ -530,6 +530,13 @@
       "citiesCount": 13
     },
     {
+      "elo": 5210,
+      "club": "FoW Tutelaries",
+      "clubCode": "PRNNGT",
+      "president": "MN13",
+      "citiesCount": 13
+    },
+    {
       "elo": 5206,
       "club": "Force Of War V",
       "clubCode": "HRQQNR",
@@ -549,13 +556,6 @@
       "clubCode": "TMRTCR",
       "president": "PawStormX",
       "citiesCount": null
-    },
-    {
-      "elo": 5176,
-      "club": "FoW Tutelaries",
-      "clubCode": "PRNNGT",
-      "president": "MN13",
-      "citiesCount": 13
     },
     {
       "elo": 5172,
