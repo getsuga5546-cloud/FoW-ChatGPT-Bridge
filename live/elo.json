@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-16T07:42:38.942Z",
+  "generated_at": "2026-12-16T10:25:17.374Z",
   "count": 89,
   "clubs": [
     {
@@ -453,6 +453,13 @@
       "citiesCount": 8
     },
     {
+      "elo": 5310,
+      "club": "FoW Twin Essence",
+      "clubCode": "BTPPKS",
+      "president": "X10",
+      "citiesCount": 13
+    },
+    {
       "elo": 5303,
       "club": "FoW Cheers!",
       "clubCode": "KCJNLD",
@@ -471,13 +478,6 @@
       "club": "The FoW Beach House",
       "clubCode": "QMGGFC",
       "president": "MN 2",
-      "citiesCount": 13
-    },
-    {
-      "elo": 5282,
-      "club": "FoW Twin Essence",
-      "clubCode": "BTPPKS",
-      "president": "X10",
       "citiesCount": 13
     },
     {
