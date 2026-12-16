@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-16T10:25:17.374Z",
+  "generated_at": "2026-12-16T21:47:35.395Z",
   "count": 89,
   "clubs": [
     {
@@ -40,70 +40,70 @@
       "citiesCount": null
     },
     {
-      "elo": 6865,
+      "elo": 6894,
       "club": "Force Of Warmongers",
       "clubCode": "KQLLHJ",
       "president": "Warmongers Prez",
       "citiesCount": null
     },
     {
-      "elo": 6861,
+      "elo": 6890,
       "club": "FoW Magslingers",
       "clubCode": "JCTQHD",
       "president": "FKR 25",
       "citiesCount": null
     },
     {
-      "elo": 6799,
+      "elo": 6770,
       "club": "FoW Full Throttle",
       "clubCode": "CFMFRF",
       "president": "RD 2315",
       "citiesCount": 14
     },
     {
-      "elo": 6791,
-      "club": "FoW Sobrenatural BR3",
-      "clubCode": "TGPNJJ",
-      "president": "RLG 337",
-      "citiesCount": null
-    },
-    {
-      "elo": 6740,
+      "elo": 6768,
       "club": "FoW Ordem e Progresso",
       "clubCode": "QTTKPC",
       "president": "OC270",
       "citiesCount": null
     },
     {
-      "elo": 6667,
+      "elo": 6762,
+      "club": "FoW Sobrenatural BR3",
+      "clubCode": "TGPNJJ",
+      "president": "RLG 337",
+      "citiesCount": null
+    },
+    {
+      "elo": 6697,
       "club": "FoW Mystic Mages",
       "clubCode": "NGTHMT",
       "president": "Feb 9",
       "citiesCount": null
     },
     {
-      "elo": 6645,
-      "club": "FoW Fuel",
-      "clubCode": "PRBHMM",
-      "president": "OC142",
-      "citiesCount": 13
-    },
-    {
-      "elo": 6637,
+      "elo": 6666,
       "club": "FoW Flower Garden",
       "clubCode": "NJPHDJ",
       "president": "1445",
       "citiesCount": null
     },
     {
-      "elo": 6625,
+      "elo": 6617,
+      "club": "FoW Fuel",
+      "clubCode": "PRBHMM",
+      "president": "OC142",
+      "citiesCount": 13
+    },
+    {
+      "elo": 6595,
       "club": "Force of War IV",
       "clubCode": "RLBLPB",
       "president": "FL 13",
       "citiesCount": null
     },
     {
-      "elo": 6573,
+      "elo": 6544,
       "club": "FoW Royal Abattoir",
       "clubCode": "LDQSQM",
       "president": "Steakopolis",
