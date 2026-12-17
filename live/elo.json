@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-17T12:42:12.007Z",
+  "generated_at": "2026-12-17T13:03:15.315Z",
   "count": 89,
   "clubs": [
     {
@@ -110,7 +110,7 @@
       "citiesCount": null
     },
     {
-      "elo": 6499,
+      "elo": 6528,
       "club": "FoW Sobrenatural BR7",
       "clubCode": "HQLHFK",
       "president": "Full Moon 1",
