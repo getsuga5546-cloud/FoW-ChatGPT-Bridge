@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-17T05:56:47.177Z",
+  "generated_at": "2026-12-17T12:42:12.007Z",
   "count": 89,
   "clubs": [
     {
@@ -159,6 +159,13 @@
       "citiesCount": 13
     },
     {
+      "elo": 6287,
+      "club": "FoW Eternal Crown",
+      "clubCode": "NFLDLC",
+      "president": "MY-6",
+      "citiesCount": null
+    },
+    {
       "elo": 6285,
       "club": "FoW Fero's Legacy",
       "clubCode": "QTTBRF",
@@ -213,13 +220,6 @@
       "clubCode": "BKGGJL",
       "president": "Celestra",
       "citiesCount": 13
-    },
-    {
-      "elo": 6259,
-      "club": "FoW Eternal Crown",
-      "clubCode": "NFLDLC",
-      "president": "MY-6",
-      "citiesCount": null
     },
     {
       "elo": 6158,
