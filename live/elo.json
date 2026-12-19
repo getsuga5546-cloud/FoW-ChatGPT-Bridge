@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-19T01:44:46.305Z",
+  "generated_at": "2026-12-19T12:42:27.849Z",
   "count": 89,
   "clubs": [
     {
@@ -40,70 +40,70 @@
       "citiesCount": null
     },
     {
-      "elo": 6894,
+      "elo": 6922,
       "club": "Force Of Warmongers",
       "clubCode": "KQLLHJ",
       "president": "Warmongers Prez",
       "citiesCount": null
     },
     {
-      "elo": 6890,
+      "elo": 6919,
       "club": "FoW Magslingers",
       "clubCode": "JCTQHD",
       "president": "FKR 25",
       "citiesCount": null
     },
     {
-      "elo": 6828,
+      "elo": 6799,
       "club": "FoW Full Throttle",
       "clubCode": "CFMFRF",
       "president": "RD 2315",
       "citiesCount": 14
     },
     {
-      "elo": 6800,
+      "elo": 6772,
       "club": "FoW Ordem e Progresso",
       "clubCode": "QTTKPC",
       "president": "OC270",
       "citiesCount": null
     },
     {
-      "elo": 6701,
+      "elo": 6733,
       "club": "FoW Sobrenatural BR3",
       "clubCode": "TGPNJJ",
       "president": "RLG 337",
       "citiesCount": null
     },
     {
-      "elo": 6699,
+      "elo": 6727,
       "club": "FoW Mystic Mages",
       "clubCode": "NGTHMT",
       "president": "Feb 9",
       "citiesCount": null
     },
     {
-      "elo": 6696,
+      "elo": 6664,
       "club": "FoW Flower Garden",
       "clubCode": "NJPHDJ",
       "president": "1445",
       "citiesCount": null
     },
     {
-      "elo": 6616,
-      "club": "FoW Fuel",
-      "clubCode": "PRBHMM",
-      "president": "OC142",
-      "citiesCount": 13
-    },
-    {
-      "elo": 6595,
+      "elo": 6625,
       "club": "Force of War IV",
       "clubCode": "RLBLPB",
       "president": "FL 13",
       "citiesCount": null
     },
     {
-      "elo": 6559,
+      "elo": 6588,
+      "club": "FoW Fuel",
+      "clubCode": "PRBHMM",
+      "president": "OC142",
+      "citiesCount": 13
+    },
+    {
+      "elo": 6529,
       "club": "FoW Sobrenatural BR7",
       "clubCode": "HQLHFK",
       "president": "Full Moon 1",
