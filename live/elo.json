@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-19T12:45:08.995Z",
+  "generated_at": "2026-12-19T13:16:14.981Z",
   "count": 89,
   "clubs": [
     {
@@ -278,7 +278,7 @@
       "citiesCount": 13
     },
     {
-      "elo": 5856,
+      "elo": 5822,
       "club": "FoW Diamond Dust",
       "clubCode": "CSDCQC",
       "president": "IRIS-3",
