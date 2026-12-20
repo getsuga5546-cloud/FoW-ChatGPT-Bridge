@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-20T09:05:52.193Z",
+  "generated_at": "2026-12-20T09:08:41.385Z",
   "count": 89,
   "clubs": [
     {
@@ -68,24 +68,24 @@
       "citiesCount": null
     },
     {
-      "elo": 6703,
+      "elo": 6735,
       "club": "FoW Sobrenatural BR3",
       "clubCode": "TGPNJJ",
       "president": "RLG 337",
       "citiesCount": null
     },
     {
-      "elo": 6698,
-      "club": "FoW Mystic Mages",
-      "clubCode": "NGTHMT",
-      "president": "Feb 9",
-      "citiesCount": null
-    },
-    {
-      "elo": 6694,
+      "elo": 6722,
       "club": "FoW Flower Garden",
       "clubCode": "NJPHDJ",
       "president": "1445",
+      "citiesCount": null
+    },
+    {
+      "elo": 6666,
+      "club": "FoW Mystic Mages",
+      "clubCode": "NGTHMT",
+      "president": "Feb 9",
       "citiesCount": null
     },
     {
@@ -96,21 +96,21 @@
       "citiesCount": 13
     },
     {
-      "elo": 6595,
-      "club": "Force of War IV",
-      "clubCode": "RLBLPB",
-      "president": "FL 13",
-      "citiesCount": null
-    },
-    {
-      "elo": 6560,
+      "elo": 6588,
       "club": "FoW Sobrenatural BR7",
       "clubCode": "HQLHFK",
       "president": "Full Moon 1",
       "citiesCount": null
     },
     {
-      "elo": 6481,
+      "elo": 6567,
+      "club": "Force of War IV",
+      "clubCode": "RLBLPB",
+      "president": "FL 13",
+      "citiesCount": null
+    },
+    {
+      "elo": 6453,
       "club": "FoW Royal Abattoir",
       "clubCode": "LDQSQM",
       "president": "Steakopolis",
