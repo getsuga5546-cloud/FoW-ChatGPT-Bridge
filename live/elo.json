@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-20T23:03:27.976Z",
+  "generated_at": "2026-12-21T00:10:40.152Z",
   "count": 89,
   "clubs": [
     {
@@ -124,6 +124,13 @@
       "citiesCount": null
     },
     {
+      "elo": 6342,
+      "club": "FoW RingoRacoons",
+      "clubCode": "PLCJKH",
+      "president": "SP-2",
+      "citiesCount": null
+    },
+    {
       "elo": 6315,
       "club": "FoW Eternal Crown",
       "clubCode": "NFLDLC",
@@ -135,13 +142,6 @@
       "club": "FoW Warmonger Bulls",
       "clubCode": "SQBDQT",
       "president": "WarHawk",
-      "citiesCount": null
-    },
-    {
-      "elo": 6313,
-      "club": "FoW RingoRacoons",
-      "clubCode": "PLCJKH",
-      "president": "SP-2",
       "citiesCount": null
     },
     {
@@ -215,7 +215,7 @@
       "citiesCount": null
     },
     {
-      "elo": 6258,
+      "elo": 6229,
       "club": "Force of War III",
       "clubCode": "BKGGJL",
       "president": "Celestra",
