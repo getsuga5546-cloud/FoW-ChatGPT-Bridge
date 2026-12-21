@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-21T00:10:40.152Z",
+  "generated_at": "2026-12-21T01:08:15.062Z",
   "count": 89,
   "clubs": [
     {
@@ -68,17 +68,10 @@
       "citiesCount": null
     },
     {
-      "elo": 6735,
+      "elo": 6766,
       "club": "FoW Sobrenatural BR3",
       "clubCode": "TGPNJJ",
       "president": "RLG 337",
-      "citiesCount": null
-    },
-    {
-      "elo": 6722,
-      "club": "FoW Flower Garden",
-      "clubCode": "NJPHDJ",
-      "president": "1445",
       "citiesCount": null
     },
     {
@@ -86,6 +79,13 @@
       "club": "FoW Mystic Mages",
       "clubCode": "NGTHMT",
       "president": "Feb 9",
+      "citiesCount": null
+    },
+    {
+      "elo": 6691,
+      "club": "FoW Flower Garden",
+      "clubCode": "NJPHDJ",
+      "president": "1445",
       "citiesCount": null
     },
     {
