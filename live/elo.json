@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-21T09:28:14.922Z",
+  "generated_at": "2026-12-21T16:37:33.652Z",
   "count": 89,
   "clubs": [
     {
@@ -54,7 +54,7 @@
       "citiesCount": null
     },
     {
-      "elo": 6828,
+      "elo": 6857,
       "club": "FoW Full Throttle",
       "clubCode": "CFMFRF",
       "president": "RD 2315",
@@ -68,66 +68,59 @@
       "citiesCount": null
     },
     {
-      "elo": 6766,
+      "elo": 6737,
       "club": "FoW Sobrenatural BR3",
       "clubCode": "TGPNJJ",
       "president": "RLG 337",
       "citiesCount": null
     },
     {
-      "elo": 6694,
+      "elo": 6726,
       "club": "FoW Mystic Mages",
       "clubCode": "NGTHMT",
       "president": "Feb 9",
       "citiesCount": null
     },
     {
-      "elo": 6691,
-      "club": "FoW Flower Garden",
-      "clubCode": "NJPHDJ",
-      "president": "1445",
-      "citiesCount": null
-    },
-    {
-      "elo": 6648,
+      "elo": 6677,
       "club": "FoW Fuel",
       "clubCode": "PRBHMM",
       "president": "OC142",
       "citiesCount": 13
     },
     {
-      "elo": 6588,
+      "elo": 6659,
+      "club": "FoW Flower Garden",
+      "clubCode": "NJPHDJ",
+      "president": "1445",
+      "citiesCount": null
+    },
+    {
+      "elo": 6559,
       "club": "FoW Sobrenatural BR7",
       "clubCode": "HQLHFK",
       "president": "Full Moon 1",
       "citiesCount": null
     },
     {
-      "elo": 6539,
-      "club": "Force of War IV",
-      "clubCode": "RLBLPB",
-      "president": "FL 13",
-      "citiesCount": null
-    },
-    {
-      "elo": 6484,
+      "elo": 6519,
       "club": "FoW Royal Abattoir",
       "clubCode": "LDQSQM",
       "president": "Steakopolis",
       "citiesCount": null
     },
     {
-      "elo": 6391,
-      "club": "FoW Made In Brazil",
-      "clubCode": "JJTDHF",
-      "president": "OC269",
+      "elo": 6504,
+      "club": "Force of War IV",
+      "clubCode": "RLBLPB",
+      "president": "FL 13",
       "citiesCount": null
     },
     {
-      "elo": 6342,
-      "club": "FoW RingoRacoons",
-      "clubCode": "PLCJKH",
-      "president": "SP-2",
+      "elo": 6421,
+      "club": "FoW Made In Brazil",
+      "clubCode": "JJTDHF",
+      "president": "OC269",
       "citiesCount": null
     },
     {
@@ -149,6 +142,13 @@
       "club": "FoW Fero's Legacy",
       "clubCode": "QTTBRF",
       "president": "CranBerry",
+      "citiesCount": null
+    },
+    {
+      "elo": 6312,
+      "club": "FoW RingoRacoons",
+      "clubCode": "PLCJKH",
+      "president": "SP-2",
       "citiesCount": null
     },
     {
