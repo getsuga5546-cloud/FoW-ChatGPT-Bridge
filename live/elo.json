@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-22T12:17:17.454Z",
+  "generated_at": "2026-12-22T15:15:34.457Z",
   "count": 89,
   "clubs": [
     {
@@ -61,32 +61,25 @@
       "citiesCount": 14
     },
     {
-      "elo": 6802,
+      "elo": 6831,
       "club": "FoW Ordem e Progresso",
       "clubCode": "QTTKPC",
       "president": "OC270",
       "citiesCount": null
     },
     {
-      "elo": 6737,
+      "elo": 6766,
       "club": "FoW Sobrenatural BR3",
       "clubCode": "TGPNJJ",
       "president": "RLG 337",
       "citiesCount": null
     },
     {
-      "elo": 6726,
+      "elo": 6697,
       "club": "FoW Mystic Mages",
       "clubCode": "NGTHMT",
       "president": "Feb 9",
       "citiesCount": null
-    },
-    {
-      "elo": 6677,
-      "club": "FoW Fuel",
-      "clubCode": "PRBHMM",
-      "president": "OC142",
-      "citiesCount": 13
     },
     {
       "elo": 6659,
@@ -96,10 +89,24 @@
       "citiesCount": null
     },
     {
+      "elo": 6648,
+      "club": "FoW Fuel",
+      "clubCode": "PRBHMM",
+      "president": "OC142",
+      "citiesCount": 13
+    },
+    {
       "elo": 6559,
       "club": "FoW Sobrenatural BR7",
       "clubCode": "HQLHFK",
       "president": "Full Moon 1",
+      "citiesCount": null
+    },
+    {
+      "elo": 6532,
+      "club": "Force of War IV",
+      "clubCode": "RLBLPB",
+      "president": "FL 13",
       "citiesCount": null
     },
     {
@@ -110,14 +117,7 @@
       "citiesCount": null
     },
     {
-      "elo": 6504,
-      "club": "Force of War IV",
-      "clubCode": "RLBLPB",
-      "president": "FL 13",
-      "citiesCount": null
-    },
-    {
-      "elo": 6421,
+      "elo": 6393,
       "club": "FoW Made In Brazil",
       "clubCode": "JJTDHF",
       "president": "OC269",
