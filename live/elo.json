@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-22T15:15:34.457Z",
+  "generated_at": "2026-12-23T08:40:16.505Z",
   "count": 89,
   "clubs": [
     {
@@ -82,7 +82,7 @@
       "citiesCount": null
     },
     {
-      "elo": 6659,
+      "elo": 6687,
       "club": "FoW Flower Garden",
       "clubCode": "NJPHDJ",
       "president": "1445",
@@ -96,17 +96,17 @@
       "citiesCount": 13
     },
     {
-      "elo": 6559,
-      "club": "FoW Sobrenatural BR7",
-      "clubCode": "HQLHFK",
-      "president": "Full Moon 1",
-      "citiesCount": null
-    },
-    {
       "elo": 6532,
       "club": "Force of War IV",
       "clubCode": "RLBLPB",
       "president": "FL 13",
+      "citiesCount": null
+    },
+    {
+      "elo": 6531,
+      "club": "FoW Sobrenatural BR7",
+      "clubCode": "HQLHFK",
+      "president": "Full Moon 1",
       "citiesCount": null
     },
     {
