@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-23T16:13:33.029Z",
+  "generated_at": "2026-12-24T05:54:06.790Z",
   "count": 89,
   "clubs": [
     {
@@ -54,7 +54,7 @@
       "citiesCount": null
     },
     {
-      "elo": 6857,
+      "elo": 6885,
       "club": "FoW Full Throttle",
       "clubCode": "CFMFRF",
       "president": "RD 2315",
@@ -68,14 +68,14 @@
       "citiesCount": null
     },
     {
-      "elo": 6766,
+      "elo": 6738,
       "club": "FoW Sobrenatural BR3",
       "clubCode": "TGPNJJ",
       "president": "RLG 337",
       "citiesCount": null
     },
     {
-      "elo": 6697,
+      "elo": 6727,
       "club": "FoW Mystic Mages",
       "clubCode": "NGTHMT",
       "president": "Feb 9",
@@ -89,14 +89,14 @@
       "citiesCount": null
     },
     {
-      "elo": 6648,
+      "elo": 6618,
       "club": "FoW Fuel",
       "clubCode": "PRBHMM",
       "president": "OC142",
       "citiesCount": 13
     },
     {
-      "elo": 6532,
+      "elo": 6563,
       "club": "Force of War IV",
       "clubCode": "RLBLPB",
       "president": "FL 13",
@@ -110,7 +110,7 @@
       "citiesCount": null
     },
     {
-      "elo": 6519,
+      "elo": 6488,
       "club": "FoW Royal Abattoir",
       "clubCode": "LDQSQM",
       "president": "Steakopolis",
