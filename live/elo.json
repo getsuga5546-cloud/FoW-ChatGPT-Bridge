@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-24T17:22:22.378Z",
+  "generated_at": "2026-12-24T20:05:47.590Z",
   "count": 89,
   "clubs": [
     {
@@ -327,17 +327,17 @@
       "citiesCount": 13
     },
     {
+      "elo": 5579,
+      "club": "FoW Shooters",
+      "clubCode": "MMPTBB",
+      "president": "shot 7",
+      "citiesCount": 13
+    },
+    {
       "elo": 5552,
       "club": "FoW Sentinel 3",
       "clubCode": "GMPLQL",
       "president": "Hokusai 20",
-      "citiesCount": 13
-    },
-    {
-      "elo": 5546,
-      "club": "FoW Shooters",
-      "clubCode": "MMPTBB",
-      "president": "shot 7",
       "citiesCount": 13
     },
     {
