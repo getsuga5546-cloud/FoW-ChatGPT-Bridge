@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-25T09:09:07.735Z",
+  "generated_at": "2026-12-25T14:02:31.485Z",
   "count": 89,
   "clubs": [
     {
@@ -348,13 +348,6 @@
       "citiesCount": 13
     },
     {
-      "elo": 5472,
-      "club": "FoW Soul Society",
-      "clubCode": "LQNTCH",
-      "president": "Amethys",
-      "citiesCount": 13
-    },
-    {
       "elo": 5464,
       "club": "FoW Neverland II",
       "clubCode": "BTDMNB",
@@ -366,6 +359,13 @@
       "club": "Force Of War II",
       "clubCode": "CGBHTG",
       "president": "BarBerry",
+      "citiesCount": 13
+    },
+    {
+      "elo": 5441,
+      "club": "FoW Soul Society",
+      "clubCode": "LQNTCH",
+      "president": "Amethys",
       "citiesCount": 13
     },
     {
