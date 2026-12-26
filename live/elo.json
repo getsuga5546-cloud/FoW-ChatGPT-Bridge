@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-26T18:41:57.939Z",
+  "generated_at": "2026-12-26T18:56:04.530Z",
   "count": 89,
   "clubs": [
     {
@@ -278,7 +278,7 @@
       "citiesCount": 13
     },
     {
-      "elo": 5841,
+      "elo": 5869,
       "club": "FoW Bope",
       "clubCode": "HDDKRN",
       "president": "Issac 32",
@@ -299,7 +299,7 @@
       "citiesCount": 13
     },
     {
-      "elo": 5750,
+      "elo": 5722,
       "club": "FoW Soul Guard",
       "clubCode": "BBGPGR",
       "president": "June 2",
@@ -313,7 +313,7 @@
       "citiesCount": 13
     },
     {
-      "elo": 5613,
+      "elo": 5641,
       "club": "FoW Sentinels",
       "clubCode": "LNDGDP",
       "president": "Mahkota 3",
@@ -341,7 +341,7 @@
       "citiesCount": 13
     },
     {
-      "elo": 5534,
+      "elo": 5506,
       "club": "FoW Encore Racoons",
       "clubCode": "DRCQRR",
       "president": "Wn-3",
