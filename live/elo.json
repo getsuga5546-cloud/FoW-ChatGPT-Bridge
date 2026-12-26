@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-26T01:36:11.368Z",
+  "generated_at": "2026-12-26T04:21:54.476Z",
   "count": 89,
   "clubs": [
     {
@@ -299,7 +299,7 @@
       "citiesCount": 13
     },
     {
-      "elo": 5722,
+      "elo": 5750,
       "club": "FoW Soul Guard",
       "clubCode": "BBGPGR",
       "president": "June 2",
@@ -313,7 +313,7 @@
       "citiesCount": 13
     },
     {
-      "elo": 5641,
+      "elo": 5613,
       "club": "FoW Sentinels",
       "clubCode": "LNDGDP",
       "president": "Mahkota 3",
@@ -327,17 +327,17 @@
       "citiesCount": 13
     },
     {
+      "elo": 5580,
+      "club": "FoW Sentinel 3",
+      "clubCode": "GMPLQL",
+      "president": "Hokusai 20",
+      "citiesCount": 13
+    },
+    {
       "elo": 5579,
       "club": "FoW Shooters",
       "clubCode": "MMPTBB",
       "president": "shot 7",
-      "citiesCount": 13
-    },
-    {
-      "elo": 5552,
-      "club": "FoW Sentinel 3",
-      "clubCode": "GMPLQL",
-      "president": "Hokusai 20",
       "citiesCount": 13
     },
     {
@@ -355,17 +355,17 @@
       "citiesCount": 13
     },
     {
-      "elo": 5461,
-      "club": "Force Of War II",
-      "clubCode": "CGBHTG",
-      "president": "BarBerry",
-      "citiesCount": 13
-    },
-    {
       "elo": 5441,
       "club": "FoW Soul Society",
       "clubCode": "LQNTCH",
       "president": "Amethys",
+      "citiesCount": 13
+    },
+    {
+      "elo": 5433,
+      "club": "Force Of War II",
+      "clubCode": "CGBHTG",
+      "president": "BarBerry",
       "citiesCount": 13
     },
     {
