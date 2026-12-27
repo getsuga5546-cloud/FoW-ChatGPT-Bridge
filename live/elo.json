@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-27T05:03:31.270Z",
+  "generated_at": "2026-12-27T06:13:18.664Z",
   "count": 89,
   "clubs": [
     {
@@ -89,7 +89,7 @@
       "citiesCount": null
     },
     {
-      "elo": 6618,
+      "elo": 6647,
       "club": "FoW Fuel",
       "clubCode": "PRBHMM",
       "president": "OC142",
