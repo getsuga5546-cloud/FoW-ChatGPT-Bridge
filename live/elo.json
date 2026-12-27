@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-27T06:13:18.664Z",
+  "generated_at": "2026-12-27T13:22:34.795Z",
   "count": 89,
   "clubs": [
     {
@@ -495,7 +495,7 @@
       "citiesCount": 13
     },
     {
-      "elo": 5241,
+      "elo": 5270,
       "club": "FoW Firebirds",
       "clubCode": "MRRDRS",
       "president": "Altair",
