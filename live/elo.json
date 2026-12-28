@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-28T02:21:57.958Z",
+  "generated_at": "2026-12-28T02:23:34.598Z",
   "count": 89,
   "clubs": [
     {
@@ -215,17 +215,17 @@
       "citiesCount": 13
     },
     {
-      "elo": 6198,
-      "club": "Force of War III",
-      "clubCode": "BKGGJL",
-      "president": "Celestra",
-      "citiesCount": 13
-    },
-    {
-      "elo": 6175,
+      "elo": 6205,
       "club": "FoW Icebears Drei",
       "clubCode": "CCGQHQ",
       "president": "MRH2",
+      "citiesCount": 13
+    },
+    {
+      "elo": 6170,
+      "club": "Force of War III",
+      "clubCode": "BKGGJL",
+      "president": "Celestra",
       "citiesCount": 13
     },
     {
