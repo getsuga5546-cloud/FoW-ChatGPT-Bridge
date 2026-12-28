@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-28T02:23:34.598Z",
+  "generated_at": "2026-12-28T15:52:59.303Z",
   "count": 89,
   "clubs": [
     {
@@ -562,7 +562,7 @@
       "club": "FoW Scorpion XX",
       "clubCode": "RNCPLJ",
       "president": "OC400",
-      "citiesCount": null
+      "citiesCount": 8
     },
     {
       "elo": 5084,
