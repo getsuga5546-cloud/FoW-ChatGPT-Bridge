@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-29T18:05:31.086Z",
+  "generated_at": "2026-12-30T03:50:41.009Z",
   "count": 89,
   "clubs": [
     {
@@ -467,6 +467,13 @@
       "citiesCount": 25
     },
     {
+      "elo": 5301,
+      "club": "FoW Firebirds",
+      "clubCode": "MRRDRS",
+      "president": "Altair",
+      "citiesCount": 13
+    },
+    {
       "elo": 5300,
       "club": "FoW Ice Bears",
       "clubCode": "DFTHCS",
@@ -485,13 +492,6 @@
       "club": "The FoW Beach House",
       "clubCode": "QMGGFC",
       "president": "MN 2",
-      "citiesCount": 13
-    },
-    {
-      "elo": 5270,
-      "club": "FoW Firebirds",
-      "clubCode": "MRRDRS",
-      "president": "Altair",
       "citiesCount": 13
     },
     {
