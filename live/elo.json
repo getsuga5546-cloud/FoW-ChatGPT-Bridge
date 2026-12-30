@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-30T15:49:26.661Z",
+  "generated_at": "2026-12-30T16:32:13.027Z",
   "count": 89,
   "clubs": [
     {
@@ -47,42 +47,42 @@
       "citiesCount": null
     },
     {
-      "elo": 6948,
+      "elo": 6976,
       "club": "FoW Magslingers",
       "clubCode": "JCTQHD",
       "president": "FKR 25",
       "citiesCount": null
     },
     {
-      "elo": 6860,
-      "club": "FoW Ordem e Progresso",
-      "clubCode": "QTTKPC",
-      "president": "OC270",
-      "citiesCount": null
-    },
-    {
-      "elo": 6827,
+      "elo": 6855,
       "club": "FoW Full Throttle",
       "clubCode": "CFMFRF",
       "president": "RD 2315",
       "citiesCount": 14
     },
     {
-      "elo": 6755,
+      "elo": 6832,
+      "club": "FoW Ordem e Progresso",
+      "clubCode": "QTTKPC",
+      "president": "OC270",
+      "citiesCount": null
+    },
+    {
+      "elo": 6783,
       "club": "FoW Mystic Mages",
       "clubCode": "NGTHMT",
       "president": "Feb 9",
       "citiesCount": null
     },
     {
-      "elo": 6739,
+      "elo": 6711,
       "club": "FoW Sobrenatural BR3",
       "clubCode": "TGPNJJ",
       "president": "RLG 337",
       "citiesCount": null
     },
     {
-      "elo": 6659,
+      "elo": 6631,
       "club": "FoW Flower Garden",
       "clubCode": "NJPHDJ",
       "president": "1445",
@@ -96,28 +96,28 @@
       "citiesCount": 13
     },
     {
-      "elo": 6565,
+      "elo": 6597,
       "club": "Force of War IV",
       "clubCode": "RLBLPB",
       "president": "FL 13",
       "citiesCount": null
     },
     {
-      "elo": 6559,
+      "elo": 6527,
       "club": "FoW Sobrenatural BR7",
       "clubCode": "HQLHFK",
       "president": "Full Moon 1",
       "citiesCount": null
     },
     {
-      "elo": 6458,
+      "elo": 6488,
       "club": "FoW Royal Abattoir",
       "clubCode": "LDQSQM",
       "president": "Steakopolis",
       "citiesCount": null
     },
     {
-      "elo": 6422,
+      "elo": 6392,
       "club": "FoW Made In Brazil",
       "clubCode": "JJTDHF",
       "president": "OC269",
