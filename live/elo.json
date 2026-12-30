@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-30T15:49:01.392Z",
+  "generated_at": "2026-12-30T15:49:26.661Z",
   "count": 89,
   "clubs": [
     {
@@ -446,6 +446,13 @@
       "citiesCount": 13
     },
     {
+      "elo": 5328,
+      "club": "FoW Ice Bears",
+      "clubCode": "DFTHCS",
+      "president": "July-1",
+      "citiesCount": 13
+    },
+    {
       "elo": 5314,
       "club": "FoW SunWings",
       "clubCode": "DQLBCD",
@@ -492,13 +499,6 @@
       "club": "FoW Imperial Legacy",
       "clubCode": "HCFCRD",
       "president": "May 2",
-      "citiesCount": 13
-    },
-    {
-      "elo": 5238,
-      "club": "FoW Ice Bears",
-      "clubCode": "DFTHCS",
-      "president": "July-1",
       "citiesCount": 13
     },
     {
