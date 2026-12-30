@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-30T03:50:41.009Z",
+  "generated_at": "2026-12-30T05:00:56.108Z",
   "count": 89,
   "clubs": [
     {
@@ -334,17 +334,17 @@
       "citiesCount": 13
     },
     {
+      "elo": 5554,
+      "club": "FoW Shooters",
+      "clubCode": "MMPTBB",
+      "president": "shot 7",
+      "citiesCount": 13
+    },
+    {
       "elo": 5534,
       "club": "FoW Encore Racoons",
       "clubCode": "DRCQRR",
       "president": "Wn-3",
-      "citiesCount": 13
-    },
-    {
-      "elo": 5521,
-      "club": "FoW Shooters",
-      "clubCode": "MMPTBB",
-      "president": "shot 7",
       "citiesCount": 13
     },
     {
