@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-31T05:48:11.607Z",
+  "generated_at": "2026-12-31T05:50:43.959Z",
   "count": 89,
   "clubs": [
     {
@@ -82,18 +82,18 @@
       "citiesCount": null
     },
     {
+      "elo": 6647,
+      "club": "FoW Fuel",
+      "clubCode": "PRBHMM",
+      "president": "OC142",
+      "citiesCount": 13
+    },
+    {
       "elo": 6631,
       "club": "FoW Flower Garden",
       "clubCode": "NJPHDJ",
       "president": "1445",
       "citiesCount": null
-    },
-    {
-      "elo": 6618,
-      "club": "FoW Fuel",
-      "clubCode": "PRBHMM",
-      "president": "OC142",
-      "citiesCount": 13
     },
     {
       "elo": 6597,
