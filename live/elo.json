@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2026-12-30T17:21:04.552Z",
+  "generated_at": "2026-12-31T05:00:34.021Z",
   "count": 89,
   "clubs": [
     {
@@ -362,6 +362,13 @@
       "citiesCount": 13
     },
     {
+      "elo": 5430,
+      "club": "FoW IceBears Deux",
+      "clubCode": "FDJKGL",
+      "president": "IBS 8",
+      "citiesCount": 13
+    },
+    {
       "elo": 5423,
       "club": "FoW S34h3hs77u2h",
       "clubCode": "LMKCMP",
@@ -380,13 +387,6 @@
       "club": "FoW Sentinels 5",
       "clubCode": "JFPTQP",
       "president": "S5 Prez",
-      "citiesCount": 13
-    },
-    {
-      "elo": 5402,
-      "club": "FoW IceBears Deux",
-      "clubCode": "FDJKGL",
-      "president": "IBS 8",
       "citiesCount": 13
     },
     {
