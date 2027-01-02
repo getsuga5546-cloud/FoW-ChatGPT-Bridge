@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "fow-production",
-  "generated_at": "2027-01-01T20:45:27.064Z",
+  "generated_at": "2027-01-02T00:36:39.369Z",
   "count": 89,
   "clubs": [
     {
@@ -12,14 +12,14 @@
       "citiesCount": 9
     },
     {
-      "elo": 7039,
+      "elo": 7067,
       "club": "FoW Evolution",
       "clubCode": "SPFLJH",
       "president": "Evo Prez",
       "citiesCount": null
     },
     {
-      "elo": 7038,
+      "elo": 7066,
       "club": "Force of War X",
       "clubCode": "KQHFPQ",
       "president": "X2",
@@ -40,17 +40,24 @@
       "citiesCount": null
     },
     {
-      "elo": 6949,
+      "elo": 6921,
       "club": "Force Of Warmongers",
       "clubCode": "KQLLHJ",
       "president": "Warmongers Prez",
       "citiesCount": null
     },
     {
-      "elo": 6945,
+      "elo": 6917,
       "club": "FoW Magslingers",
       "clubCode": "JCTQHD",
       "president": "FKR 25",
+      "citiesCount": null
+    },
+    {
+      "elo": 6889,
+      "club": "FoW Ordem e Progresso",
+      "clubCode": "QTTKPC",
+      "president": "OC270",
       "citiesCount": null
     },
     {
@@ -61,42 +68,35 @@
       "citiesCount": 14
     },
     {
-      "elo": 6860,
-      "club": "FoW Ordem e Progresso",
-      "clubCode": "QTTKPC",
-      "president": "OC270",
-      "citiesCount": null
-    },
-    {
-      "elo": 6783,
+      "elo": 6754,
       "club": "FoW Mystic Mages",
       "clubCode": "NGTHMT",
       "president": "Feb 9",
       "citiesCount": null
     },
     {
-      "elo": 6711,
+      "elo": 6739,
       "club": "FoW Sobrenatural BR3",
       "clubCode": "TGPNJJ",
       "president": "RLG 337",
       "citiesCount": null
     },
     {
-      "elo": 6648,
+      "elo": 6677,
       "club": "FoW Fuel",
       "clubCode": "PRBHMM",
       "president": "OC142",
       "citiesCount": 13
     },
     {
-      "elo": 6633,
+      "elo": 6605,
       "club": "FoW Flower Garden",
       "clubCode": "NJPHDJ",
       "president": "1445",
       "citiesCount": null
     },
     {
-      "elo": 6585,
+      "elo": 6556,
       "club": "FoW Sobrenatural BR7",
       "clubCode": "HQLHFK",
       "president": "Full Moon 1",
@@ -110,14 +110,14 @@
       "citiesCount": null
     },
     {
-      "elo": 6430,
+      "elo": 6462,
       "club": "FoW Royal Abattoir",
       "clubCode": "LDQSQM",
       "president": "Steakopolis",
       "citiesCount": null
     },
     {
-      "elo": 6421,
+      "elo": 6389,
       "club": "FoW Made In Brazil",
       "clubCode": "JJTDHF",
       "president": "OC269",
